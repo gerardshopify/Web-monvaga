@@ -1,277 +1,261 @@
-<!DOCTYPE html><html class="dark" lang="en"><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>MONVAGA | Estructuras Metálicas</title>
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contacto - Monvaga</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
                     "colors": {
-                        "on-surface": "#e2e3e1",
-                        "background": "#121413",
-                        "on-tertiary-fixed": "#161c21",
-                        "on-surface-variant": "#c5c6ca",
-                        "surface-container-high": "#282a29",
-                        "on-secondary": "#571f00",
-                        "surface-container": "#1e201f",
-                        "outline-variant": "#44474a",
-                        "error": "#ffb4ab",
-                        "surface-variant": "#333534",
-                        "outline": "#8f9194",
-                        "surface-tint": "#c5c6cb",
-                        "surface": "#121413",
-                        "on-tertiary": "#2b3136",
-                        "on-primary-fixed": "#191c1f",
-                        "primary-fixed": "#e1e2e7",
-                        "secondary-fixed": "#ffdbcc",
-                        "on-tertiary-fixed-variant": "#41474d",
-                        "surface-container-low": "#1a1c1b",
-                        "secondary-container": "#ee6818",
-                        "on-primary": "#2e3134",
-                        "tertiary": "#c1c7cd",
-                        "on-secondary-container": "#4c1a00",
-                        "inverse-primary": "#5c5f62",
-                        "surface-container-highest": "#333534",
-                        "inverse-on-surface": "#2f3130",
-                        "surface-dim": "#121413",
-                        "secondary": "#ffb694",
-                        "inverse-surface": "#e2e3e1",
-                        "on-error": "#690005",
-                        "on-primary-fixed-variant": "#44474a",
-                        "primary": "#c5c6cb",
-                        "on-secondary-fixed-variant": "#7b2f00",
-                        "on-error-container": "#ffdad6",
-                        "on-secondary-fixed": "#351000",
-                        "tertiary-fixed": "#dde3ea",
-                        "on-tertiary-container": "#797f85",
-                        "error-container": "#93000a",
-                        "secondary-fixed-dim": "#ffb694",
-                        "on-primary-container": "#7c7e82",
-                        "tertiary-container": "#0e1419",
-                        "tertiary-fixed-dim": "#c1c7cd",
-                        "surface-container-lowest": "#0d0f0e",
-                        "primary-fixed-dim": "#c5c6cb",
-                        "on-background": "#e2e3e1",
-                        "surface-bright": "#383a38",
-                        "primary-container": "#111417",
-                        "carbon-black": "#111417",
-                        "steel-grey": "#2C3237",
-                        "off-white": "#F5F5F3",
-                        "industrial-orange": "#ee6818"
+                        "surface-container-low": "#f3f3f3",
+                        "outline-variant": "#e1bfb8",
+                        "outline": "#8d706b",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "primary": "#ac2d18",
+                        "tertiary": "#00647e",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#8d1604",
+                        "surface-container": "#eeeeee",
+                        "structural-line": "#E0E0E0",
+                        "on-surface-variant": "#59413c",
+                        "steel-gray": "#707070",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#e4e2e1",
+                        "on-primary-fixed": "#3f0300",
+                        "surface-tint": "#af2f1a",
+                        "surface-container-high": "#e8e8e8",
+                        "on-background": "#1a1c1c",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#e4e2e1",
+                        "primary-fixed-dim": "#ffb4a6",
+                        "inverse-on-surface": "#f1f1f1",
+                        "error": "#ba1a1a",
+                        "anthracite": "#333333",
+                        "on-tertiary-fixed-variant": "#004d62",
+                        "on-secondary-container": "#656464",
+                        "tertiary-container": "#007f9e",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#001f29",
+                        "surface-bright": "#f9f9f9",
+                        "burnt-orange": "#D64B33",
+                        "surface-dim": "#dadada",
+                        "background": "#f9f9f9",
+                        "on-secondary-fixed-variant": "#474747",
+                        "tertiary-fixed": "#b9eaff",
+                        "surface": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-container": "#fafdff",
+                        "tertiary-fixed-dim": "#73d3f6",
+                        "primary-container": "#ce452e",
+                        "primary-fixed": "#ffdad3",
+                        "on-primary-container": "#fffbff",
+                        "inverse-primary": "#ffb4a6",
+                        "secondary": "#5f5e5e",
+                        "on-tertiary": "#ffffff"
                     },
                     "borderRadius": {
-                        "DEFAULT": "0px",
-                        "lg": "0px",
-                        "xl": "0px",
-                        "full": "0px"
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
                     },
                     "spacing": {
-                        "container-max": "1440px",
-                        "grid-columns": "12",
-                        "gutter": "24px",
-                        "margin-desktop": "64px",
-                        "margin-mobile": "20px"
+                        "section-padding": "8rem",
+                        "stack-sm": "0.5rem",
+                        "stack-lg": "3rem",
+                        "grid-gutter": "2rem",
+                        "stack-md": "1.5rem",
+                        "grid-margin": "4rem"
                     },
                     "fontFamily": {
-                        "body-md": ["Inter"],
-                        "label-mono": ["Space Mono"],
-                        "display-lg": ["Archivo Narrow"],
-                        "headline-md": ["Archivo Narrow"],
+                        "caption": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-display": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
                         "body-lg": ["Inter"],
-                        "headline-lg-mobile": ["Archivo Narrow"],
-                        "headline-lg": ["Archivo Narrow"]
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"]
                     },
                     "fontSize": {
-                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                        "label-mono": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "400"}],
-                        "display-lg": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "0.05em", "fontWeight": "600"}],
-                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                        "headline-lg-mobile": ["32px", {"lineHeight": "36px", "letterSpacing": "0.02em", "fontWeight": "700"}],
-                        "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "0.02em", "fontWeight": "700"}]
-                    },
-                    "borderWidth": {
-                        "DEFAULT": "1px",
-                        "0": "0",
-                        "2": "2px",
-                        "3": "3px",
-                        "4": "4px",
-                        "8": "8px",
+                        "caption": ["14px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
                     }
-                },
-            },
+                }
+            }
         }
     </script>
 <style>
-        body {
-            background-color: theme('colors.carbon-black');
-            color: theme('colors.on-surface');
-            -webkit-font-smoothing: antialiased;
-        }
-        
-        .blueprint-grid {
+        .pattern-structural {
             background-image: 
-                linear-gradient(to right, theme('colors.outline-variant') 1px, transparent 1px),
-                linear-gradient(to bottom, theme('colors.outline-variant') 1px, transparent 1px);
-            background-size: 40px 40px;
-            background-position: center top;
-        }
-
-        .blueprint-grid-fine {
-            background-image: 
-                linear-gradient(to right, theme('colors.outline-variant') 1px, transparent 1px),
-                linear-gradient(to bottom, theme('colors.outline-variant') 1px, transparent 1px);
-            background-size: 8px 8px;
-            opacity: 0.2;
-        }
-
-        .dimension-line {
-            position: relative;
-            display: inline-block;
-        }
-        .dimension-line::before, .dimension-line::after {
-            content: '';
-            position: absolute;
-            top: 50%;
-            width: 10px;
-            height: 1px;
-            background-color: theme('colors.outline-variant');
-        }
-        .dimension-line::before { left: -15px; }
-        .dimension-line::after { right: -15px; }
-        .dimension-line-vert::before, .dimension-line-vert::after {
-            content: '';
-            position: absolute;
-            left: 50%;
-            height: 10px;
-            width: 1px;
-            background-color: theme('colors.outline-variant');
-        }
-        
-        .crosshair {
-            position: absolute;
-            width: 9px;
-            height: 9px;
-        }
-        .crosshair::before, .crosshair::after {
-            content: '';
-            position: absolute;
-            background-color: theme('colors.outline-variant');
-        }
-        .crosshair::before { top: 4px; left: 0; width: 9px; height: 1px; }
-        .crosshair::after { top: 0; left: 4px; width: 1px; height: 9px; }
-
-        .btn-primary {
-            @apply bg-industrial-orange text-carbon-black font-headline-md uppercase px-6 py-3 transition-colors duration-200 hover:bg-[#d65d15] inline-flex items-center justify-center;
-        }
-        .btn-secondary {
-            @apply bg-transparent border border-off-white text-off-white font-headline-md uppercase px-6 py-3 transition-colors duration-200 hover:bg-off-white/10 inline-flex items-center justify-center;
-        }
-        
-        .card-panel {
-            @apply bg-steel-grey border border-outline-variant relative p-6 transition-colors duration-300;
-        }
-        .card-panel:hover {
-            @apply border-industrial-orange;
-        }
-
-        .form-input {
-            @apply bg-steel-grey border border-outline-variant text-on-surface font-body-md px-4 py-3 w-full focus:outline-none focus:border-industrial-orange focus:ring-0 transition-colors;
-        }
-        
-        .section-divider {
-            @apply border-t border-outline-variant w-full;
-        }
-
-        /* Hide scrollbar for slider */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
+                linear-gradient(to right, #E0E0E0 1px, transparent 1px),
+                linear-gradient(to bottom, #E0E0E0 1px, transparent 1px);
+            background-size: 4rem 4rem;
+            background-position: center center;
         }
     </style>
 </head>
-<body class="font-body-md">
-<!-- 1. TopNavBar -->
-<header class="bg-surface dark:bg-surface docked full-width top-0 sticky border-b border-outline-variant flat no shadows z-50">
-<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<div class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tight">
-                MONVAGA
-            </div>
-<div class="hidden md:flex items-center space-x-8">
-<a class="text-secondary font-bold border-b-2 border-secondary pb-1 text-label-mono font-label-mono uppercase tracking-wider opacity-80 transition-opacity" href="#">Empresa</a>
-<a class="text-on-surface-variant hover:text-on-surface text-label-mono font-label-mono uppercase tracking-wider hover:bg-surface-container-high transition-colors duration-200 px-2 py-1" href="#servicios">Servicios</a>
-<a class="text-on-surface-variant hover:text-on-surface text-label-mono font-label-mono uppercase tracking-wider hover:bg-surface-container-high transition-colors duration-200 px-2 py-1" href="#sectores">Sectores</a>
-<a class="text-on-surface-variant hover:text-on-surface text-label-mono font-label-mono uppercase tracking-wider hover:bg-surface-container-high transition-colors duration-200 px-2 py-1" href="#proyectos">Proyectos</a>
-<a class="text-on-surface-variant hover:text-on-surface text-label-mono font-label-mono uppercase tracking-wider hover:bg-surface-container-high transition-colors duration-200 px-2 py-1" href="#sostenibilidad">Sostenibilidad</a>
-<a class="text-on-surface-variant hover:text-on-surface text-label-mono font-label-mono uppercase tracking-wider hover:bg-surface-container-high transition-colors duration-200 px-2 py-1" href="#noticias">Noticias</a>
-</div>
-<div class="hidden md:flex items-center space-x-6">
-<span class="text-on-surface-variant text-label-mono font-label-mono">973 19 63 55</span>
-<button class="btn-primary py-2 text-sm bg-industrial-orange text-carbon-black">Solicitar presupuesto</button>
-</div>
-<button class="md:hidden text-on-surface">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
-</button>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-burnt-orange selection:text-white">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md full-width top-0 sticky z-50 border-b border-structural-line dark:border-outline flat no shadows">
+<div class="flex justify-between items-center w-full px-grid-margin max-w-7xl mx-auto py-4">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tighter">Monvaga</div>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-anthracite dark:text-surface-variant hover:text-primary transition-colors hover:text-burnt-orange dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Empresa</a>
+<a class="font-label-caps text-label-caps text-anthracite dark:text-surface-variant hover:text-primary transition-colors hover:text-burnt-orange dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Sostenibilidad</a>
+<a class="font-label-caps text-label-caps text-anthracite dark:text-surface-variant hover:text-primary transition-colors hover:text-burnt-orange dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Proyectos</a>
+<a class="font-label-caps text-label-caps text-anthracite dark:text-surface-variant hover:text-primary transition-colors hover:text-burnt-orange dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Noticias</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-burnt-orange dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Contacto</a>
 </nav>
+<a class="hidden md:inline-flex items-center justify-center bg-burnt-orange text-white font-label-caps text-label-caps px-6 py-3 uppercase rounded-none hover:bg-anthracite transition-colors duration-300" href="#">
+                Contactar
+            </a>
+<button class="md:hidden text-anthracite">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu</span>
+</button>
+</div>
 </header>
-<!-- 2. Hero -->
-<section class="relative min-h-[90vh] flex items-center border-b border-outline-variant overflow-hidden">
-<div class="absolute inset-0 z-0">
-<div class="bg-cover bg-center w-full h-full opacity-30 mix-blend-luminosity" data-alt="A highly detailed black and white photograph of a massive industrial steel structure during assembly. The scene emphasizes precision engineering, sharp angles, and heavy metal beams intersecting in a geometric pattern. High contrast lighting highlights the metallic textures against a dark, moody background, conveying a sober, authoritative industrial aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcf3u1DvscduFTKevyZwnBwf0my-gakf_k_Y7LIeMM5Q3cPJ69HrAwVGzeLHjML2Hmb20Mk6SfjiL0GrrTM6N4e_DSSo5ETMHOclcHh4ODIuGdUczwjWXAQIBWggITj4JEDPPORbwTb2rUQhL5vgyzUEjaJn8C048DVhBoVs-v2qqvwZm-LHQCJ6OqiSJURz4cwtg4gDiMrCs8423dk9PEOGn5vLlV-C1qTvqY4NIvA8l7NPH3y7yVQpiUZu1ECYj7OGX4hdKeM6k')"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-carbon-black via-transparent to-carbon-black/80"></div>
-<div class="absolute inset-0 blueprint-grid-fine"></div>
+<!-- Main Content -->
+<main class="relative min-h-screen">
+<!-- Background Pattern -->
+<div class="absolute inset-0 pattern-structural opacity-50 pointer-events-none"></div>
+<section class="relative max-w-7xl mx-auto px-grid-margin py-section-padding z-10">
+<div class="mb-grid-gutter border-b border-structural-line pb-stack-lg">
+<h1 class="font-headline-display text-headline-display text-anthracite mb-stack-sm md:text-headline-display text-headline-lg-mobile">Hablemos de tu proyecto</h1>
+<p class="font-body-lg text-body-lg text-steel-gray max-w-2xl">Transformamos el acero en estructuras que dan forma al futuro. Cuéntanos qué necesitas.</p>
 </div>
-<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-20">
-<div class="grid grid-cols-12 gap-gutter">
-<div class="col-span-12 md:col-span-9 lg:col-span-8">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">01</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[100px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest dimension-line px-4">Estructuras Metálicas</span>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter">
+<!-- Left: Contact Info -->
+<div class="md:col-span-5 flex flex-col gap-stack-lg">
+<div class="border-l border-structural-line pl-stack-md">
+<h2 class="font-headline-md text-headline-md text-anthracite mb-stack-md">Datos de Contacto</h2>
+<div class="flex flex-col gap-stack-sm mb-stack-lg">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-burnt-orange mt-1">call</span>
+<div>
+<p class="font-label-caps text-label-caps text-steel-gray mb-1">Teléfono</p>
+<a class="font-body-lg text-body-lg text-anthracite hover:text-burnt-orange transition-colors" href="tel:973196355">973 19 63 55</a>
 </div>
-<h1 class="text-headline-lg-mobile md:text-display-lg font-display-lg text-on-surface uppercase mb-6 leading-tight">
-                        Estructuras metálicas <br>llave en mano para <span class="text-industrial-orange">naves industriales</span> y grandes edificios
-                    </h1>
-<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mb-10 border-l border-industrial-orange pl-6">
-                        Diseñamos, fabricamos y montamos estructura atornillada de alta precisión. Más de 40 años ejecutando proyectos en plazo en toda España.
-                    </p>
-<div class="flex flex-col sm:flex-row gap-4 mb-16">
-<a class="btn-primary" href="#contacto">
-                            Solicita tu presupuesto
-                            <span class="material-symbols-outlined ml-2" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</div>
+<div class="flex items-start gap-4 mt-stack-sm">
+<span class="material-symbols-outlined text-burnt-orange mt-1">mail</span>
+<div>
+<p class="font-label-caps text-label-caps text-steel-gray mb-1">Email</p>
+<a class="font-body-lg text-body-lg text-anthracite hover:text-burnt-orange transition-colors" href="mailto:monvaga@monvaga.com">monvaga@monvaga.com</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-burnt-orange mt-1">location_on</span>
+<div>
+<p class="font-label-caps text-label-caps text-steel-gray mb-1">Oficina Central</p>
+<p class="font-body-lg text-body-lg text-anthracite">
+                                        carretera C13 - KM 13<br/>
+                                        25660 Alcoletge, Lleida
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Socials -->
+<div class="border-l border-structural-line pl-stack-md mt-stack-md">
+<p class="font-label-caps text-label-caps text-steel-gray mb-stack-sm">Síguenos</p>
+<div class="flex gap-4">
+<a class="text-anthracite hover:text-burnt-orange transition-colors flex items-center gap-2 font-label-caps text-label-caps group" href="#">
+<span>Instagram</span>
+<div class="h-[1px] w-4 bg-anthracite group-hover:bg-burnt-orange group-hover:w-8 transition-all"></div>
 </a>
-<a class="btn-secondary" href="#proyectos">
-                            Ver proyectos
-                        </a>
-</div>
-<!-- Micro-data grid -->
-<div class="grid grid-cols-3 gap-0 border-t border-l border-outline-variant bg-steel-grey/50 backdrop-blur-sm max-w-2xl">
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<div class="crosshair -top-[4px] -left-[4px]"></div>
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">FUNDACIÓN</span>
-<span class="block text-headline-md font-headline-md text-on-surface">Desde 1982</span>
-</div>
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">CAPACIDAD</span>
-<span class="block text-headline-md font-headline-md text-on-surface">Taller propio CNC</span>
-</div>
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">TECNOLOGÍA</span>
-<span class="block text-headline-md font-headline-md text-on-surface">100% atornillada</span>
+<a class="text-anthracite hover:text-burnt-orange transition-colors flex items-center gap-2 font-label-caps text-label-caps group" href="#">
+<span>Linkedin</span>
+<div class="h-[1px] w-4 bg-anthracite group-hover:bg-burnt-orange group-hover:w-8 transition-all"></div>
+</a>
 </div>
 </div>
+<!-- Map Placeholder -->
+<div class="mt-auto pt-stack-lg w-full h-64 border border-structural-line bg-surface-container-low overflow-hidden relative">
+<img class="w-full h-full object-cover filter grayscale opacity-80 mix-blend-multiply" data-alt="A highly detailed minimalist grayscale map showing the industrial zone of Alcoletge, Lleida, Spain. The map style is clean, engineered, and resembles an architectural blueprint with precise thin lines. Subtle brand accents in burnt orange highlight the location marker. The overall aesthetic is bright, high-end, and perfectly aligned with a light-mode industrial luxury design system." data-location="Alcoletge, Lleida, Spain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7ib0Ljly39yl4N73hNnqccS0CzgtWyUJGl7pceX2-ra_Hut4UlwTxhjVdC2ckAaLezTXlrWyqO_GeOC5mLRiOpWCqjTpZujC-brDWjoJHdLR1BLyR3C6JbQsa4jwMhMlr2uOHICf255Mrh7d8G4UkLh2mWsz6X3xk1dHX_1DAIjH60eJZffTS9MKvu-myavR49s31MnIxAgZT_5Mlep69PbGyDQE4G7Skfo03SAmXvQh_UKAbAY4h"/>
+<div class="absolute inset-0 border border-structural-line m-2 pointer-events-none"></div>
+</div>
+</div>
+<!-- Right: Form -->
+<div class="md:col-span-7 bg-white p-grid-gutter border border-structural-line shadow-sm relative">
+<!-- Decorative architectural lines -->
+<div class="absolute top-0 left-8 w-[1px] h-full bg-structural-line pointer-events-none"></div>
+<div class="absolute top-8 left-0 w-full h-[1px] bg-structural-line pointer-events-none"></div>
+<div class="relative z-10 pl-stack-md pt-stack-md">
+<form action="#" class="flex flex-col gap-stack-lg" method="POST">
+<div class="flex flex-col md:flex-row gap-stack-md">
+<div class="flex-1 relative">
+<input class="peer w-full bg-transparent border-0 border-b border-anthracite focus:border-b-2 focus:border-burnt-orange focus:ring-0 px-0 py-2 font-body-md text-anthracite placeholder-transparent transition-all" id="nombre" name="nombre" placeholder="Nombre" required="" type="text"/>
+<label class="absolute left-0 -top-3.5 text-steel-gray font-caption text-caption transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-caption peer-focus:text-burnt-orange" for="nombre">Nombre completo</label>
+</div>
+<div class="flex-1 relative">
+<input class="peer w-full bg-transparent border-0 border-b border-anthracite focus:border-b-2 focus:border-burnt-orange focus:ring-0 px-0 py-2 font-body-md text-anthracite placeholder-transparent transition-all" id="telefono" name="telefono" placeholder="Teléfono" type="tel"/>
+<label class="absolute left-0 -top-3.5 text-steel-gray font-caption text-caption transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-caption peer-focus:text-burnt-orange" for="telefono">Teléfono</label>
+</div>
+</div>
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b border-anthracite focus:border-b-2 focus:border-burnt-orange focus:ring-0 px-0 py-2 font-body-md text-anthracite placeholder-transparent transition-all" id="email" name="email" placeholder="Email" required="" type="email"/>
+<label class="absolute left-0 -top-3.5 text-steel-gray font-caption text-caption transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-caption peer-focus:text-burnt-orange" for="email">Email corporativo</label>
+</div>
+<div class="relative mt-stack-sm">
+<textarea class="peer w-full bg-transparent border-0 border-b border-anthracite focus:border-b-2 focus:border-burnt-orange focus:ring-0 px-0 py-2 font-body-md text-anthracite placeholder-transparent transition-all resize-none" id="mensaje" name="mensaje" placeholder="Mensaje" required="" rows="4"></textarea>
+<label class="absolute left-0 -top-3.5 text-steel-gray font-caption text-caption transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-caption peer-focus:text-burnt-orange" for="mensaje">Detalles del proyecto o consulta</label>
+</div>
+<div class="flex items-center gap-2 mt-stack-sm">
+<input class="border-anthracite text-burnt-orange focus:ring-burnt-orange rounded-none w-4 h-4" id="privacidad" type="checkbox"/>
+<label class="font-caption text-caption text-steel-gray" for="privacidad">He leído y acepto la <a class="text-anthracite underline hover:text-burnt-orange" href="#">Política de privacidad</a>.</label>
+</div>
+<button class="self-start mt-stack-md bg-burnt-orange text-white font-label-caps text-label-caps px-8 py-4 uppercase rounded-none hover:bg-anthracite transition-colors duration-300 flex items-center gap-2 group" type="submit">
+                                Enviar mensaje
+                                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</form>
 </div>
 </div>
 </div>
 </section>
-
-
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-lowest full-width py-stack-lg border-t border-structural-line dark:border-outline flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter w-full px-grid-margin max-w-7xl mx-auto">
+<div>
+<div class="font-headline-md text-headline-md font-bold text-anthracite dark:text-surface-bright mb-stack-md">Monvaga</div>
+<p class="font-caption text-caption text-secondary dark:text-on-surface-variant">© 2024 Monvaga Structural Steel. Todos los derechos reservados.</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="font-body-md text-body-md text-secondary dark:text-on-surface-variant hover:text-burnt-orange underline-offset-4 hover:underline transition-all" href="#">Privacidad</a>
+<a class="font-body-md text-body-md text-secondary dark:text-on-surface-variant hover:text-burnt-orange underline-offset-4 hover:underline transition-all" href="#">Aviso Legal</a>
+<a class="font-body-md text-body-md text-secondary dark:text-on-surface-variant hover:text-burnt-orange underline-offset-4 hover:underline transition-all" href="#">Cookies</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="font-body-md text-body-md text-secondary dark:text-on-surface-variant hover:text-burnt-orange underline-offset-4 hover:underline transition-all flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-size: 18px;">open_in_new</span> Instagram
+                </a>
+<a class="font-body-md text-body-md text-secondary dark:text-on-surface-variant hover:text-burnt-orange underline-offset-4 hover:underline transition-all flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-size: 18px;">open_in_new</span> Linkedin
+                </a>
+</div>
+</div>
+</footer>
 </body></html>

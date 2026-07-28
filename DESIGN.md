@@ -1,154 +1,170 @@
 ---
-name: Steel & Precision
+name: Steel Precision System
 colors:
-  surface: '#121413'
-  surface-dim: '#121413'
-  surface-bright: '#383a38'
-  surface-container-lowest: '#0d0f0e'
-  surface-container-low: '#1a1c1b'
-  surface-container: '#1e201f'
-  surface-container-high: '#282a29'
-  surface-container-highest: '#333534'
-  on-surface: '#e2e3e1'
-  on-surface-variant: '#c5c6ca'
-  inverse-surface: '#e2e3e1'
-  inverse-on-surface: '#2f3130'
-  outline: '#8f9194'
-  outline-variant: '#44474a'
-  surface-tint: '#c5c6cb'
-  primary: '#c5c6cb'
-  on-primary: '#2e3134'
-  primary-container: '#111417'
-  on-primary-container: '#7c7e82'
-  inverse-primary: '#5c5f62'
-  secondary: '#ffb694'
-  on-secondary: '#571f00'
-  secondary-container: '#ee6818'
-  on-secondary-container: '#4c1a00'
-  tertiary: '#c1c7cd'
-  on-tertiary: '#2b3136'
-  tertiary-container: '#0e1419'
-  on-tertiary-container: '#797f85'
-  error: '#ffb4ab'
-  on-error: '#690005'
-  error-container: '#93000a'
-  on-error-container: '#ffdad6'
-  primary-fixed: '#e1e2e7'
-  primary-fixed-dim: '#c5c6cb'
-  on-primary-fixed: '#191c1f'
-  on-primary-fixed-variant: '#44474a'
-  secondary-fixed: '#ffdbcc'
-  secondary-fixed-dim: '#ffb694'
-  on-secondary-fixed: '#351000'
-  on-secondary-fixed-variant: '#7b2f00'
-  tertiary-fixed: '#dde3ea'
-  tertiary-fixed-dim: '#c1c7cd'
-  on-tertiary-fixed: '#161c21'
-  on-tertiary-fixed-variant: '#41474d'
-  background: '#121413'
-  on-background: '#e2e3e1'
-  surface-variant: '#333534'
+  surface: '#f9f9f9'
+  surface-dim: '#dadada'
+  surface-bright: '#f9f9f9'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f3f3f3'
+  surface-container: '#eeeeee'
+  surface-container-high: '#e8e8e8'
+  surface-container-highest: '#e2e2e2'
+  on-surface: '#1a1c1c'
+  on-surface-variant: '#59413c'
+  inverse-surface: '#2f3131'
+  inverse-on-surface: '#f1f1f1'
+  outline: '#8d706b'
+  outline-variant: '#e1bfb8'
+  surface-tint: '#af2f1a'
+  primary: '#ac2d18'
+  on-primary: '#ffffff'
+  primary-container: '#ce452e'
+  on-primary-container: '#fffbff'
+  inverse-primary: '#ffb4a6'
+  secondary: '#5f5e5e'
+  on-secondary: '#ffffff'
+  secondary-container: '#e4e2e1'
+  on-secondary-container: '#656464'
+  tertiary: '#00647e'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#007f9e'
+  on-tertiary-container: '#fafdff'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#ffdad3'
+  primary-fixed-dim: '#ffb4a6'
+  on-primary-fixed: '#3f0300'
+  on-primary-fixed-variant: '#8d1604'
+  secondary-fixed: '#e4e2e1'
+  secondary-fixed-dim: '#c8c6c6'
+  on-secondary-fixed: '#1b1c1c'
+  on-secondary-fixed-variant: '#474747'
+  tertiary-fixed: '#b9eaff'
+  tertiary-fixed-dim: '#73d3f6'
+  on-tertiary-fixed: '#001f29'
+  on-tertiary-fixed-variant: '#004d62'
+  background: '#f9f9f9'
+  on-background: '#1a1c1c'
+  surface-variant: '#e2e2e2'
+  anthracite: '#333333'
+  burnt-orange: '#D64B33'
+  steel-gray: '#707070'
+  structural-line: '#E0E0E0'
 typography:
-  display-lg:
-    fontFamily: Archivo Narrow
-    fontSize: 80px
+  headline-display:
+    fontFamily: Montserrat
+    fontSize: 64px
     fontWeight: '700'
-    lineHeight: 88px
+    lineHeight: '1.1'
     letterSpacing: -0.02em
   headline-lg:
-    fontFamily: Archivo Narrow
-    fontSize: 48px
+    fontFamily: Montserrat
+    fontSize: 40px
     fontWeight: '700'
-    lineHeight: 52px
-    letterSpacing: 0.02em
+    lineHeight: '1.2'
+    letterSpacing: -0.01em
   headline-lg-mobile:
-    fontFamily: Archivo Narrow
+    fontFamily: Montserrat
     fontSize: 32px
     fontWeight: '700'
-    lineHeight: 36px
-    letterSpacing: 0.02em
+    lineHeight: '1.2'
   headline-md:
-    fontFamily: Archivo Narrow
+    fontFamily: Montserrat
     fontSize: 24px
     fontWeight: '600'
-    lineHeight: 32px
-    letterSpacing: 0.05em
+    lineHeight: '1.3'
   body-lg:
     fontFamily: Inter
     fontSize: 18px
     fontWeight: '400'
-    lineHeight: 28px
+    lineHeight: '1.6'
   body-md:
     fontFamily: Inter
     fontSize: 16px
     fontWeight: '400'
-    lineHeight: 24px
-  label-mono:
-    fontFamily: Space Mono
+    lineHeight: '1.6'
+  label-caps:
+    fontFamily: Inter
     fontSize: 12px
-    fontWeight: '400'
-    lineHeight: 16px
+    fontWeight: '700'
+    lineHeight: '1'
     letterSpacing: 0.1em
+  caption:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: '1.4'
 spacing:
-  container-max: 1440px
-  gutter: 24px
-  margin-desktop: 64px
-  margin-mobile: 20px
-  grid-columns: '12'
+  grid-margin: 4rem
+  grid-gutter: 2rem
+  section-padding: 8rem
+  stack-sm: 0.5rem
+  stack-md: 1.5rem
+  stack-lg: 3rem
 ---
 
 ## Brand & Style
-The design system reflects the heritage of MONVAGA: an industrial powerhouse built on structural integrity and technical precision. The brand personality is **sober, authoritative, and unapologetically technical**. It speaks to engineers and project managers who value reliability over flourish.
 
-The design style is a hybrid of **Modern Industrialism and Technical Minimalism**. It utilizes a "blueprint" aesthetic—characterized by fine-lined grids, monospaced accents, and rigid alignment—to evoke the feeling of a technical drawing. Whitespace is used not for airiness, but for structural clarity, mimicking the vast scale of an industrial workshop.
+The brand personality is authoritative, engineered, and high-end. It reflects the heavy-duty nature of structural steel construction while maintaining the precision of modern engineering. The target audience includes architects, real estate developers, and industrial project managers who value reliability and technical excellence.
+
+The design style is **Minimalism with an Industrial Edge**. It utilizes generous whitespace to signify premium positioning, balanced with thin technical lines and a rigid grid that mimics architectural blueprints and steel frameworks. The visual narrative is "Industrial Luxury"—rugged enough for the construction site, but refined enough for the boardroom.
 
 ## Colors
-The palette is grounded in the raw materials of the industry. The primary background is **Carbon Black**, providing a high-contrast foundation for technical data. **Steel Grey** is used for secondary surfaces and containers to create depth without losing the sober tone.
 
-**Industrial Orange** is reserved exclusively for high-priority Call to Action (CTA) elements and critical highlights, ensuring they command attention against the dark, desaturated backdrop. **Off-White** is utilized for body text and rare light sections to ensure maximum legibility while avoiding the harshness of pure white.
+The palette is rooted in the materials of the trade. The background remains a clean, stark white to provide maximum contrast and a sense of "uncluttered" space. 
+
+- **Primary (Burnt Orange/Red):** Reserved for critical actions, highlights, and the brand mark. It evokes the energy of hot steel and high-visibility safety equipment.
+- **Secondary (Anthracite):** Used for primary typography and structural UI elements. It provides a grounded, heavy feel.
+- **Structural Gray:** A series of cool grays used for thin lines and secondary text, mimicking the look of technical drawings and galvanized steel.
 
 ## Typography
-The typographic hierarchy emphasizes structure. Headlines use **Archivo Narrow** in bold, uppercase weights to mimic the stamping on structural steel beams. The condensed nature allows for high-impact messaging even in constrained spaces.
 
-Body text uses **Inter** at a generous 18px size for optimal readability of technical specifications. For metadata, section numbering (e.g., "01 / ARCHITECTURE"), and technical labels, **Space Mono** is used to reinforce the blueprint aesthetic. Every text element should feel intentional and aligned to the underlying grid.
+Typography conveys strength and precision. **Montserrat** is used for headlines to provide a geometric, architectural feel. **Inter** is the workhorse for body copy, chosen for its extreme legibility in technical contexts.
+
+- **Scale:** Large display sizes should be used for project impact, while body copy maintains generous line heights for readability.
+- **Caps:** Use `label-caps` for section categories and small navigational elements to create a rhythmic, structured feel.
+- **Alignment:** Headlines should generally be left-aligned or centered within large blocks of whitespace to emphasize the grid.
 
 ## Layout & Spacing
-The layout is governed by a strict **12-column fluid grid**. Components must align precisely to grid lines. Spacing is rhythmic and calculated, using a base-8 scale (8px, 16px, 24px, 32px, 64px, 128px).
 
-Sections are separated by **fine 1px divider lines** in Steel Grey. To emphasize the technical nature, include "dimension lines" (thin lines with perpendicular ticks at the ends) to denote spacing between major content blocks. Desktop layouts should utilize wide margins to center the content, while mobile layouts collapse to a single column with 20px side margins.
+The layout follows a **Fixed Grid** model on desktop (12 columns, 1200px max-width) to maintain a sense of controlled engineering. On mobile, it transitions to a fluid 4-column grid.
+
+- **Vertical Rhythm:** Use large `section-padding` to separate core stories (e.g., Projects vs. Sustainability).
+- **Technical Lines:** Use 1px "structural lines" (#E0E0E0) to separate sections or group related content, reinforcing the blueprint aesthetic.
+- **Image Density:** Project imagery should span full widths or large column spans (8 or 12) to showcase the scale of the construction work.
 
 ## Elevation & Depth
-In this design system, depth is communicated through **Tonal Layering** rather than shadows. The UI is essentially flat, reflecting the two-dimensional nature of technical drawings.
 
-- **Level 0 (Base):** Carbon Black (#111417). Used for the primary background.
-- **Level 1 (Surfaces):** Steel Grey (#2C3237). Used for cards, input fields, and hover states.
-- **Level 2 (Overlays):** Off-White (#F5F5F3). Reserved for high-contrast modals or tooltips.
+Hierarchy is established through **Tonal Layers** and **Low-contrast Outlines** rather than aggressive shadows.
 
-Instead of shadows, use **1px borders** (Internal Steel Grey or Industrial Orange for focus) to define boundaries. This maintains a crisp, architectural feel.
+- **Surfaces:** Use a subtle neutral background (#F9F9F9) to distinguish secondary content blocks from the primary white page.
+- **Shadows:** When necessary for interactivity (like card hovers), use "Ambient Shadows"—extremely soft, blurred, and low-opacity (2-5%) to avoid a "heavy" digital feel.
+- **Lines:** Depth is often created by thin 1px borders that define containers, suggesting the skeleton of a building.
 
 ## Shapes
-Shapes are **strictly geometric and sharp**. A 0px border radius is the standard for all primary components (buttons, cards, images). This reinforces the "hard" industrial nature of steel construction.
 
-In rare cases where a distinction is needed for interactive small-scale elements (like checkboxes), a maximum 2px radius may be applied, but the default remains "Sharp."
+The design system utilizes **Sharp (0px)** corners for all primary structural elements, buttons, and image containers. This reinforces the industrial, "unyielding" nature of steel. 
+
+Exceptions:
+- Circular icons (e.g., social media or play buttons) may be used sparingly to break the rigidity.
+- Form inputs remain sharp to maintain consistency with the structural line motif.
 
 ## Components
 
 ### Buttons
-- **Primary:** Industrial Orange background, Carbon Black text, Uppercase Archivo Narrow. No rounded corners.
-- **Secondary:** Transparent background, 1px Off-White border, Off-White text.
-- **Hover States:** Primary buttons shift to a slightly darker orange; Secondary buttons fill with a low-opacity Off-White.
+- **Primary:** Burnt Orange background, White text, Sharp corners. No gradient. High-contrast hover state (Anthracite).
+- **Secondary:** Anthracite border (1px), Anthracite text, Sharp corners.
+- **Text Action:** All caps, 12px, bold, with a thin 1px underline that extends on hover.
 
-### Technical Elements
-- **Section Numbers:** Use Space Mono, prepended with a zero (e.g., 01, 02). Place them above section titles with a thin horizontal rule.
-- **Data Points:** Group technical specs in a grid with 1px dividers. Use labels in Space Mono and values in Archivo Narrow.
+### Cards
+- **Project Cards:** Full-bleed imagery with a thin 1px border. Titles are placed below the image in Montserrat SemiBold.
+- **News Cards:** Use a light gray background (#F9F9F9) to separate them from the main page flow.
 
-### Input Fields & Controls
-- **Inputs:** Steel Grey background, 1px border. Focus state triggers an Industrial Orange border.
-- **Checkboxes:** Square, sharp corners. Checked state is a solid Industrial Orange block.
+### Inputs
+- **Fields:** 1px Anthracite bottom-border only (no box) to mimic a "fill-in-the-blank" technical form.
+- **Focus State:** The bottom border thickens to 2px and changes to Burnt Orange.
 
-### Cards & Lists
-- **Cards:** No shadows. Defined by a 1px Steel Grey border.
-- **Lists:** Separated by horizontal 1px lines. Use "crosshair" icons at the intersection of vertical and horizontal lines for a CAD-software feel.
-
-### Imagery
-Images must be desaturated or high-contrast B&W. Use dark gradients (Carbon Black to Transparent) at the bottom or top of full-bleed images to ensure typography remains legible.
+### Decorative Elements
+- **Structural Lines:** Horizontal and vertical 1px grays used to "connect" components visually, symbolizing bolted joints and beams.
