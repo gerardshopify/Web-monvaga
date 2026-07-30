@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="dark" lang="es">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -50,101 +50,86 @@
 <section class="relative py-20 md:py-28 border-b border-outline-variant overflow-hidden">
 <div class="absolute inset-0 blueprint-grid-fine opacity-20"></div>
 <div class="relative w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">CONTACTO</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[100px]"></div>
-</div>
 <h1 class="text-headline-lg-mobile md:text-display-lg font-display-lg text-on-surface uppercase max-w-4xl">Hablemos de tu proyecto</h1>
-<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mt-6">Cuéntanos los detalles de tu obra y nuestro equipo técnico te responderá en menos de 24 horas laborables.</p>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mt-6">Transformamos el acero en estructuras que dan forma al futuro. Cuéntanos qué necesitas.</p>
 </div>
 </section>
 
 <!-- FORMULARIO + DATOS -->
 <section class="py-20 md:py-28 border-b border-outline-variant">
 <div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="grid grid-cols-12 gap-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+
+<!-- DATOS DE CONTACTO -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="border-l border-outline-variant pl-6">
+<h2 class="text-headline-md font-headline-md text-on-surface uppercase mb-6">Datos de contacto</h2>
+<div class="flex flex-col gap-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-industrial-orange mt-1">call</span>
+<div>
+<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Teléfono</span>
+<a class="block text-body-lg font-body-lg text-on-surface hover:text-industrial-orange transition-colors" href="tel:+34973196355">973 19 63 55</a>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-industrial-orange mt-1">mail</span>
+<div>
+<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Email</span>
+<a class="block text-body-lg font-body-lg text-on-surface hover:text-industrial-orange transition-colors" href="mailto:monvaga@monvaga.com">monvaga@monvaga.com</a>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-industrial-orange mt-1">location_on</span>
+<div>
+<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Oficina central</span>
+<span class="block text-body-lg font-body-lg text-on-surface">carretera C13 - KM 13<br>25660 Alcoletge, Lleida</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-l border-outline-variant pl-6">
+<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-3">Síguenos</span>
+<div class="flex gap-6">
+<a class="text-on-surface hover:text-industrial-orange transition-colors text-label-mono font-label-mono uppercase" href="https://www.instagram.com/monvagaoficial/?hl=es" rel="noopener" target="_blank">Instagram</a>
+<a class="text-on-surface hover:text-industrial-orange transition-colors text-label-mono font-label-mono uppercase" href="https://www.linkedin.com/company/monvaga/?originalSubdomain=es" rel="noopener" target="_blank">Linkedin</a>
+</div>
+</div>
+</div>
 
 <!-- FORM -->
-<div class="col-span-12 lg:col-span-7">
-<form data-contact-form="">
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+<div class="lg:col-span-7 lg:col-start-6 bg-surface-container-lowest border border-outline-variant p-6 md:p-10">
+<form class="flex flex-col gap-8" data-contact-form="">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 <div>
-<label class="form-label" for="nombre">Nombre y apellidos</label>
-<input class="form-input" id="nombre" name="nombre" required="" type="text">
-</div>
-<div>
-<label class="form-label" for="empresa">Empresa</label>
-<input class="form-input" id="empresa" name="empresa" type="text">
-</div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
-<div>
-<label class="form-label" for="email">Correo electrónico</label>
-<input class="form-input" id="email" name="email" required="" type="email">
+<label class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-2" for="nombre">Nombre completo</label>
+<input class="field-input" id="nombre" name="nombre" required="" type="text">
 </div>
 <div>
-<label class="form-label" for="telefono">Teléfono</label>
-<input class="form-input" id="telefono" name="telefono" type="tel">
+<label class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-2" for="telefono">Teléfono</label>
+<input class="field-input" id="telefono" name="telefono" type="tel">
 </div>
 </div>
-<div class="mb-6">
-<label class="form-label" for="tipo">Tipo de proyecto</label>
-<select class="form-input" id="tipo" name="tipo">
-<option>Nave logística</option>
-<option>Nave industrial</option>
-<option>Edificio terciario / comercial</option>
-<option>Mantenimiento o rehabilitación</option>
-<option>Otro</option>
-</select>
+<div>
+<label class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-2" for="email">Email corporativo</label>
+<input class="field-input" id="email" name="email" required="" type="email">
 </div>
-<div class="mb-8">
-<label class="form-label" for="mensaje">Cuéntanos tu proyecto</label>
-<textarea class="form-input" id="mensaje" name="mensaje" required="" rows="5"></textarea>
+<div>
+<label class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-2" for="mensaje">Detalles del proyecto o consulta</label>
+<textarea class="field-input" id="mensaje" name="mensaje" required="" rows="4"></textarea>
 </div>
-<button class="btn-primary" data-form-submit="" type="submit">Enviar mensaje</button>
-<p class="hidden mt-4 text-industrial-orange text-sm" data-form-feedback="">Gracias por tu mensaje. Nuestro equipo técnico se pondrá en contacto contigo en menos de 24 horas laborables.</p>
+<div class="flex items-center gap-2">
+<input class="border-anthracite text-industrial-orange" id="privacidad" required="" type="checkbox">
+<label class="text-sm text-on-surface-variant" for="privacidad">He leído y acepto la <a class="text-on-surface underline hover:text-industrial-orange" href="#">Política de privacidad</a>.</label>
+</div>
+<button class="btn-primary self-start" data-form-submit="" type="submit">
+Enviar mensaje
+<span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+<p class="hidden text-industrial-orange text-sm" data-form-feedback="">Gracias por tu mensaje. Nuestro equipo técnico se pondrá en contacto contigo en menos de 24 horas laborables.</p>
 </form>
 </div>
 
-<!-- DATOS DE CONTACTO -->
-<div class="col-span-12 lg:col-span-4 lg:col-start-9">
-<div class="space-y-px bg-outline-variant border border-outline-variant">
-<div class="bg-surface-dim p-6">
-<span class="material-symbols-outlined text-industrial-orange mb-2 block">location_on</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Planta central</span>
-<span class="block text-on-surface">Polígono Industrial Les Fallulles, Nave 12<br>25230 Mollerussa, Lleida</span>
-</div>
-<div class="bg-surface-dim p-6">
-<span class="material-symbols-outlined text-industrial-orange mb-2 block">call</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Teléfono</span>
-<a class="block text-on-surface hover:text-industrial-orange" href="tel:+34973196355">973 19 63 55</a>
-</div>
-<div class="bg-surface-dim p-6">
-<span class="material-symbols-outlined text-industrial-orange mb-2 block">mail</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Email</span>
-<a class="block text-on-surface hover:text-industrial-orange" href="mailto:info@monvaga.es">info@monvaga.es</a>
-</div>
-<div class="bg-surface-dim p-6">
-<span class="material-symbols-outlined text-industrial-orange mb-2 block">schedule</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mb-1">Horario</span>
-<span class="block text-on-surface">Lunes a viernes, 8:00 - 18:00</span>
-</div>
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- MAPA -->
-<section class="border-b border-outline-variant">
-<div class="w-full h-[400px] relative bg-steel-grey overflow-hidden">
-<img alt="Ubicación de la planta de MONVAGA en Mollerussa, Lleida" class="w-full h-full object-cover img-industrial opacity-50" src="assets/img/contact-map.svg">
-<div class="absolute inset-0 flex items-center justify-center">
-<div class="bg-surface-dim border border-industrial-orange px-6 py-4 flex items-center gap-3">
-<span class="material-symbols-outlined text-industrial-orange">location_on</span>
-<span class="text-label-mono font-label-mono text-on-surface uppercase">Polígono Les Fallulles, Mollerussa</span>
-</div>
 </div>
 </div>
 </section>
@@ -170,16 +155,16 @@
 <div>
 <span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Contacto</span>
 <ul class="mt-4 space-y-2 text-sm text-on-surface-variant">
-<li>Polígono Industrial Les Fallulles, Nave 12<br>25230 Mollerussa, Lleida</li>
+<li>carretera C13 - KM 13<br>25660 Alcoletge, Lleida</li>
 <li>973 19 63 55</li>
-<li>info@monvaga.es</li>
+<li>monvaga@monvaga.com</li>
 </ul>
 </div>
 <div>
 <span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Síguenos</span>
 <div class="flex space-x-4 mt-4">
-<a aria-label="LinkedIn" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="#">LinkedIn</a>
-<a aria-label="Instagram" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="#">Instagram</a>
+<a aria-label="LinkedIn" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="https://www.linkedin.com/company/monvaga/?originalSubdomain=es" rel="noopener" target="_blank">LinkedIn</a>
+<a aria-label="Instagram" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="https://www.instagram.com/monvagaoficial/?hl=es" rel="noopener" target="_blank">Instagram</a>
 </div>
 <a class="btn-secondary mt-6 text-sm" href="contacto.html">Solicitar presupuesto</a>
 </div>
