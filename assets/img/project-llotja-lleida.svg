@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D8CFCD" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EEEEEE"/>
+      <stop offset="1" stop-color="#E2E2E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fade)"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <g transform="translate(600.0,430.0)" fill="none" stroke="#333333" stroke-width="8.91">
+      <rect x="-138.6" y="-99.0" width="277.2" height="198.0"/>
+      <path d="M -138.6 -31.68 H 138.6 M -138.6 35.64 H 138.6 M -45.54 -99.0 V 99.0 M 45.54 -99.0 V 99.0"/>
+    </g><text x="600.0" y="872" text-anchor="middle" font-family="Arial, sans-serif" font-size="21.599999999999998" letter-spacing="2" fill="#707070">LA LLOTJA DE LLEIDA</text>
+</svg>
