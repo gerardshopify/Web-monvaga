@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D8CFCD" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EEEEEE"/>
+      <stop offset="1" stop-color="#E2E2E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#fade)"/>
+  <rect width="900" height="700" fill="url(#grid)"/>
+  <g transform="translate(450.0,350.0)" fill="none" stroke="#707070" stroke-width="6.93">
+      <path d="M -77.0 92.39999999999999 V -77.0 L 92.39999999999999 -77.0"/>
+      <path d="M -77.0 -15.4 L 23.099999999999998 -77.0"/>
+      <path d="M 69.3 -77.0 V 23.099999999999998"/>
+      <circle cx="-77.0" cy="92.39999999999999" r="9.24" fill="#707070"/>
+    </g>
+</svg>

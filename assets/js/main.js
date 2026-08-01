@@ -8,7 +8,6 @@
     document.querySelectorAll("[data-nav]").forEach(function (link) {
       if (link.getAttribute("data-nav") === page) {
         link.classList.add("nav-active");
-        link.classList.remove("text-on-surface-variant");
         link.setAttribute("aria-current", "page");
       }
     });
@@ -69,6 +68,25 @@
           feedback.classList.remove("hidden");
         }
       }, 600);
+    });
+  }
+
+  // Filtro de proyectos (Proyectos)
+  var filterGroup = document.querySelector("[data-filter-group]");
+  var filterList = document.querySelector("[data-filter-list]");
+  if (filterGroup && filterList) {
+    filterGroup.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      filterGroup.querySelectorAll("[data-filter]").forEach(function (b) {
+        b.classList.remove("is-active");
+      });
+      btn.classList.add("is-active");
+      var value = btn.getAttribute("data-filter");
+      filterList.querySelectorAll("[data-category]").forEach(function (card) {
+        var show = value === "todos" || card.getAttribute("data-category") === value;
+        card.classList.toggle("hidden", !show);
+      });
     });
   }
 

@@ -1,347 +1,210 @@
 <!DOCTYPE html>
-<html class="dark" lang="es">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MONVAGA | Estructuras Metálicas Industriales</title>
-<meta name="description" content="MONVAGA diseña, fabrica y monta estructuras metálicas llave en mano para naves industriales y grandes edificios. Más de 40 años de precisión técnica en toda España.">
+<title>Inicio | Monvaga Estructuras Metálicas</title>
+<meta name="description" content="Monvaga diseña, fabrica y monta soluciones metálicas de alta precisión: naves industriales, edificios singulares y estructuras atornilladas en toda España.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="font-body-md" data-page="inicio">
+<body data-page="inicio">
 
-<!-- HEADER -->
-<header class="bg-surface docked full-width top-0 sticky border-b border-outline-variant z-50">
-<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<a class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tight" href="index.html">MONVAGA</a>
-<div class="hidden lg:flex items-center space-x-6">
-<a class="nav-link" data-nav="inicio" href="index.html">Inicio</a>
+<header class="bg-surface/90 backdrop-blur-md w-full sticky top-0 z-50 border-b border-structural-line">
+<div class="flex justify-between items-center w-full px-6 md:px-grid-margin max-w-container mx-auto py-4">
+<a class="font-headline-md text-headline-md font-bold text-primary lowercase tracking-tight" href="index.html">monvaga</a>
+<nav class="hidden lg:flex gap-8">
 <a class="nav-link" data-nav="empresa" href="empresa.html">Empresa</a>
-<a class="nav-link" data-nav="servicios" href="servicios.html">Servicios</a>
-<a class="nav-link" data-nav="proyectos" href="proyectos.html">Proyectos</a>
 <a class="nav-link" data-nav="sostenibilidad" href="sostenibilidad.html">Sostenibilidad</a>
+<a class="nav-link" data-nav="proyectos" href="proyectos.html">Proyectos</a>
 <a class="nav-link" data-nav="noticias" href="noticias.html">Noticias</a>
 <a class="nav-link" data-nav="contacto" href="contacto.html">Contacto</a>
-</div>
-<div class="hidden lg:flex items-center space-x-6">
-<span class="text-on-surface-variant text-label-mono font-label-mono">973 19 63 55</span>
-<a class="btn-primary py-2 text-sm" href="contacto.html">Solicitar presupuesto</a>
-</div>
-<button aria-expanded="false" aria-label="Abrir menú" class="lg:hidden text-on-surface" data-menu-button="">
-<span class="material-symbols-outlined" data-icon-open="">menu</span>
-<span class="material-symbols-outlined hidden" data-icon-close="">close</span>
-</button>
 </nav>
-<div class="hidden lg:hidden border-t border-outline-variant bg-surface" data-menu-panel="">
-<div class="flex flex-col px-margin-mobile py-4 space-y-1">
-<a class="nav-link" data-nav="inicio" href="index.html">Inicio</a>
-<a class="nav-link" data-nav="empresa" href="empresa.html">Empresa</a>
-<a class="nav-link" data-nav="servicios" href="servicios.html">Servicios</a>
-<a class="nav-link" data-nav="proyectos" href="proyectos.html">Proyectos</a>
-<a class="nav-link" data-nav="sostenibilidad" href="sostenibilidad.html">Sostenibilidad</a>
-<a class="nav-link" data-nav="noticias" href="noticias.html">Noticias</a>
-<a class="nav-link" data-nav="contacto" href="contacto.html">Contacto</a>
-<a class="btn-primary py-2 text-sm mt-3 justify-center" href="contacto.html">Solicitar presupuesto</a>
+<div class="flex items-center gap-4">
+<a class="hidden lg:inline-flex btn-primary py-3 px-6" href="contacto.html">Contactar</a>
+<button class="lg:hidden text-anthracite" data-menu-button aria-label="Abrir menú" aria-expanded="false">
+<span class="material-symbols-outlined" data-icon-open>menu</span>
+<span class="material-symbols-outlined hidden" data-icon-close>close</span>
+</button>
+</div>
+</div>
+<div class="hidden lg:hidden border-t border-structural-line bg-surface" data-menu-panel>
+<div class="flex flex-col px-6 py-4 gap-1">
+<a class="nav-link py-2" data-nav="empresa" href="empresa.html">Empresa</a>
+<a class="nav-link py-2" data-nav="sostenibilidad" href="sostenibilidad.html">Sostenibilidad</a>
+<a class="nav-link py-2" data-nav="proyectos" href="proyectos.html">Proyectos</a>
+<a class="nav-link py-2" data-nav="noticias" href="noticias.html">Noticias</a>
+<a class="nav-link py-2" data-nav="contacto" href="contacto.html">Contacto</a>
+<a class="btn-primary justify-center mt-3" href="contacto.html">Contactar</a>
 </div>
 </div>
 </header>
 
 <main>
 <!-- HERO -->
-<section class="relative min-h-[85vh] flex items-center border-b border-outline-variant overflow-hidden">
-<div class="absolute inset-0 z-0">
-<div class="bg-cover bg-center w-full h-full opacity-30 mix-blend-luminosity" style="background-image: url('assets/img/hero-industrial.svg')"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-carbon-black via-transparent to-carbon-black/80"></div>
-<div class="absolute inset-0 blueprint-grid-fine"></div>
+<section class="relative min-h-[85vh] flex items-end overflow-hidden">
+<div class="absolute inset-0">
+<img src="assets/img/hero-industrial.svg" alt="Estructura metálica industrial en fase de montaje" class="w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-t from-anthracite via-anthracite/30 to-transparent"></div>
 </div>
-<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-20">
-<div class="grid grid-cols-12 gap-gutter">
-<div class="col-span-12 md:col-span-9 lg:col-span-8">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">01</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[100px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest dimension-line px-4">Estructuras Metálicas</span>
-</div>
-<h1 class="text-headline-lg-mobile md:text-display-lg font-display-lg text-on-surface uppercase mb-6 leading-tight">
-Estructuras metálicas <br>llave en mano para <span class="text-industrial-orange">naves industriales</span> y grandes edificios
-</h1>
-<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mb-10 border-l border-industrial-orange pl-6">
-Diseñamos, fabricamos y montamos estructura atornillada de alta precisión. Más de 40 años ejecutando proyectos en plazo en toda España.
-</p>
-<div class="flex flex-col sm:flex-row gap-4 mb-16">
-<a class="btn-primary" href="contacto.html">
-Solicita tu presupuesto
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
-<a class="btn-secondary" href="proyectos.html">Ver proyectos</a>
-</div>
-<div class="grid grid-cols-3 gap-0 border-t border-l border-outline-variant bg-steel-grey/50 backdrop-blur-sm max-w-2xl">
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<div class="crosshair -top-[4px] -left-[4px]"></div>
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">FUNDACIÓN</span>
-<span class="block text-headline-md font-headline-md text-on-surface">Desde 1982</span>
-</div>
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">CAPACIDAD</span>
-<span class="block text-headline-md font-headline-md text-on-surface">Taller propio CNC</span>
-</div>
-<div class="border-r border-b border-outline-variant p-4 relative group hover:bg-surface-container-high transition-colors">
-<span class="block text-label-mono font-label-mono text-on-surface-variant mb-1">TECNOLOGÍA</span>
-<span class="block text-headline-md font-headline-md text-on-surface">100% atornillada</span>
-</div>
-</div>
-</div>
-</div>
+<div class="relative z-10 w-full max-w-container mx-auto px-6 md:px-grid-margin py-16 md:py-24">
+<h1 class="font-headline-display text-headline-display-mobile md:text-headline-display text-white max-w-3xl mb-8">Transformamos el acero en estructuras que dan forma al futuro.</h1>
+<a class="btn-primary" href="contacto.html">Contacta</a>
 </div>
 </section>
 
-<!-- QUIÉNES SOMOS (resumen) -->
-<section class="py-20 md:py-28 border-b border-outline-variant">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="grid grid-cols-12 gap-gutter items-center">
-<div class="col-span-12 lg:col-span-5">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">02</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[60px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">La empresa</span>
-</div>
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase mb-6">Ingeniería y precisión desde 1982</h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">
-MONVAGA es un grupo industrial especializado en el diseño, fabricación y montaje de estructura metálica para proyectos de gran envergadura. Trabajamos con equipos propios de ingeniería, taller CNC y montadores certificados para garantizar plazos y precisión milimétrica en cada obra.
-</p>
-<a class="btn-secondary" href="empresa.html">
-Conoce la empresa
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
-</div>
-<div class="col-span-12 lg:col-span-6 lg:col-start-7 mt-12 lg:mt-0">
-<div class="grid grid-cols-2 gap-px bg-outline-variant border border-outline-variant">
-<div class="bg-surface-container p-6">
-<span class="block text-display-lg font-display-lg text-on-surface" style="font-size:48px;line-height:52px;">+40</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mt-2">Años de experiencia</span>
-</div>
-<div class="bg-surface-container p-6">
-<span class="block text-display-lg font-display-lg text-on-surface" style="font-size:48px;line-height:52px;">+600</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mt-2">Proyectos ejecutados</span>
-</div>
-<div class="bg-surface-container p-6">
-<span class="block text-display-lg font-display-lg text-on-surface" style="font-size:48px;line-height:52px;">120.000t</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mt-2">Acero fabricado</span>
-</div>
-<div class="bg-surface-container p-6">
-<span class="block text-display-lg font-display-lg text-on-surface" style="font-size:48px;line-height:52px;">0</span>
-<span class="block text-label-mono font-label-mono text-on-surface-variant uppercase mt-2">Retrasos en 2025</span>
-</div>
-</div>
-</div>
-</div>
+<!-- INTRO -->
+<section class="py-16 md:py-24 border-b border-structural-line">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin">
+<p class="font-body-lg text-body-lg text-steel-gray max-w-3xl mx-auto text-center">Diseñamos, fabricamos y montamos soluciones metálicas de alta precisión, utilizando perfiles de acero estructural y chapas conformadas. Cada proyecto refleja nuestro compromiso con la excelencia ingenieril, la innovación constructiva y la creación de estructuras que trascienden el tiempo.</p>
 </div>
 </section>
 
-<!-- SERVICIOS (resumen) -->
-<section class="py-20 md:py-28 border-b border-outline-variant bg-surface-container-lowest">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">03</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[60px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Qué hacemos</span>
+<!-- ÚLTIMOS PROYECTOS -->
+<section class="py-16 md:py-24 border-b border-structural-line">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin">
+<div class="flex items-end justify-between mb-8">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-anthracite">Últimos proyectos</h2>
+<a class="btn-text" href="proyectos.html">Ver todos</a>
 </div>
-<div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-6">
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase max-w-2xl">Servicio integral, de la idea al montaje final</h2>
-<a class="btn-secondary shrink-0" href="servicios.html">
-Ver todos los servicios
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-grid-gutter">
+<a class="project-card group" href="proyecto-trias-i-pujol.html">
+<div class="aspect-[4/3] overflow-hidden">
+<img src="assets/img/project-trias-pujol.svg" alt="Ampliación del Hospital Germans Trias i Pujol">
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-outline-variant border border-outline-variant">
-<div class="card-panel !border-0">
-<span class="material-symbols-outlined text-industrial-orange text-3xl mb-4">architecture</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mb-2">Ingeniería y diseño</h3>
-<p class="text-on-surface-variant text-sm">Cálculo estructural y modelado BIM adaptado a cada proyecto.</p>
-</div>
-<div class="card-panel !border-0">
-<span class="material-symbols-outlined text-industrial-orange text-3xl mb-4">precision_manufacturing</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mb-2">Fabricación en taller</h3>
-<p class="text-on-surface-variant text-sm">Corte, soldadura y granallado con tecnología CNC propia.</p>
-</div>
-<div class="card-panel !border-0">
-<span class="material-symbols-outlined text-industrial-orange text-3xl mb-4">construction</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mb-2">Montaje en obra</h3>
-<p class="text-on-surface-variant text-sm">Equipos certificados con estructura 100% atornillada.</p>
-</div>
-<div class="card-panel !border-0">
-<span class="material-symbols-outlined text-industrial-orange text-3xl mb-4">build</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mb-2">Mantenimiento</h3>
-<p class="text-on-surface-variant text-sm">Inspección, refuerzo y rehabilitación de estructuras existentes.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- PROYECTOS DESTACADOS -->
-<section class="py-20 md:py-28 border-b border-outline-variant">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">04</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[60px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Trabajo realizado</span>
-</div>
-<div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-6">
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase max-w-2xl">Proyectos destacados</h2>
-<a class="btn-secondary shrink-0" href="proyectos.html">
-Ver todos los proyectos
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<a class="group block border border-outline-variant hover:border-industrial-orange transition-colors" href="proyecto-nave-logistica-barcelona.html">
-<div class="aspect-[4/3] overflow-hidden bg-steel-grey">
-<img alt="Nave logística de gran altura con estructura metálica atornillada" class="w-full h-full object-cover img-industrial group-hover:scale-105 transition-transform duration-500" src="assets/img/project-nave-logistica.svg">
-</div>
-<div class="p-5 border-t border-outline-variant">
-<span class="text-label-mono font-label-mono text-industrial-orange uppercase">Logística · Barcelona</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-1">Nave Logística 25.000 m²</h3>
+<div class="p-5 border-t border-structural-line">
+<span class="font-label-caps text-label-caps text-steel-gray uppercase">Sanitario · Ampliación</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mt-1">Trias i Pujol</h3>
 </div>
 </a>
-<a class="group block border border-outline-variant hover:border-industrial-orange transition-colors" href="proyecto-planta-industrial-zaragoza.html">
-<div class="aspect-[4/3] overflow-hidden bg-steel-grey">
-<img alt="Planta industrial de producción con estructura metálica" class="w-full h-full object-cover img-industrial group-hover:scale-105 transition-transform duration-500" src="assets/img/project-planta-industrial.svg">
+<div class="grid grid-rows-2 gap-grid-gutter">
+<a class="project-card group flex flex-col" href="proyecto-port-aventura-ferrari-land.html">
+<div class="aspect-[16/9] overflow-hidden">
+<img src="assets/img/project-portaventura.svg" alt="Port Aventura / Ferrari Land">
 </div>
-<div class="p-5 border-t border-outline-variant">
-<span class="text-label-mono font-label-mono text-industrial-orange uppercase">Industrial · Zaragoza</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-1">Planta de Producción</h3>
-</div>
-</a>
-<a class="group block border border-outline-variant hover:border-industrial-orange transition-colors" href="proyecto-centro-comercial-valencia.html">
-<div class="aspect-[4/3] overflow-hidden bg-steel-grey">
-<img alt="Centro comercial con estructura metálica vista" class="w-full h-full object-cover img-industrial group-hover:scale-105 transition-transform duration-500" src="assets/img/project-centro-comercial.svg">
-</div>
-<div class="p-5 border-t border-outline-variant">
-<span class="text-label-mono font-label-mono text-industrial-orange uppercase">Terciario · Valencia</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-1">Centro Comercial y de Ocio</h3>
+<div class="p-4 border-t border-structural-line">
+<h3 class="font-headline-md text-headline-md text-anthracite">Port Aventura / Ferrari Land</h3>
 </div>
 </a>
+<a class="project-card group flex flex-col" href="proyecto-la-llotja-de-lleida.html">
+<div class="aspect-[16/9] overflow-hidden">
+<img src="assets/img/project-llotja-lleida.svg" alt="La Llotja de Lleida">
 </div>
+<div class="p-4 border-t border-structural-line">
+<h3 class="font-headline-md text-headline-md text-anthracite">La Llotja de Lleida</h3>
 </div>
-</section>
-
-<!-- SOSTENIBILIDAD (resumen) -->
-<section class="py-20 md:py-28 border-b border-outline-variant bg-surface-container-lowest">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="grid grid-cols-12 gap-gutter items-center">
-<div class="col-span-12 lg:col-span-6 order-2 lg:order-1">
-<div class="aspect-video overflow-hidden border border-outline-variant">
-<img alt="Detalle de estructura metálica reciclable" class="w-full h-full object-cover img-industrial" src="assets/img/sostenibilidad-detalle.svg">
-</div>
-</div>
-<div class="col-span-12 lg:col-span-5 lg:col-start-8 order-1 lg:order-2">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">05</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[60px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Compromiso</span>
-</div>
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase mb-6">Construimos pensando en el futuro</h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">
-El acero es 100% reciclable. Trabajamos bajo certificación ISO 14001, optimizamos cada corte para reducir el desperdicio y apostamos por el montaje atornillado para facilitar la vida útil y el desmontaje de las estructuras.
-</p>
-<a class="btn-secondary" href="sostenibilidad.html">
-Ver nuestro compromiso
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
 </a>
 </div>
 </div>
 </div>
 </section>
 
-<!-- NOTICIAS (resumen) -->
-<section class="py-20 md:py-28 border-b border-outline-variant">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="flex items-center space-x-4 mb-6">
-<span class="text-label-mono font-label-mono text-industrial-orange tracking-widest">06</span>
-<div class="h-px bg-outline-variant flex-grow max-w-[60px]"></div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Actualidad</span>
+<!-- SISTEMA CONSTRUCTIVO -->
+<section class="py-16 md:py-24 border-b border-structural-line bg-surface-container-low">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin grid grid-cols-1 lg:grid-cols-12 gap-grid-gutter items-center">
+<div class="lg:col-span-6">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-anthracite mb-6">Sistema Constructivo Tecnificado</h2>
+<p class="font-body-lg text-body-lg text-steel-gray mb-8 max-w-xl">Nuestro sistema constructivo totalmente tecnificado, disponiendo de los medios, tanto materiales como humanos, para el desarrollo de las estructuras, íntegramente atornilladas, lo que nos permite obtener productos de gran calidad, con plazos ajustados de ejecución.</p>
+<a class="btn-secondary" href="empresa.html">Saber más</a>
 </div>
-<div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-6">
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase max-w-2xl">Últimas noticias</h2>
-<a class="btn-secondary shrink-0" href="noticias.html">
-Ver todas las noticias
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<div class="card-panel">
-<span class="text-label-mono font-label-mono text-on-surface-variant">14 JUL 2026</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-2 mb-2">MONVAGA renueva su certificación ISO 14001</h3>
-<p class="text-on-surface-variant text-sm">Reafirmamos nuestro compromiso ambiental en todos los procesos de fabricación.</p>
-</div>
-<div class="card-panel">
-<span class="text-label-mono font-label-mono text-on-surface-variant">02 JUN 2026</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-2 mb-2">Nueva línea de corte por láser en el taller central</h3>
-<p class="text-on-surface-variant text-sm">Ampliamos capacidad productiva para reducir plazos de fabricación.</p>
-</div>
-<div class="card-panel">
-<span class="text-label-mono font-label-mono text-on-surface-variant">18 ABR 2026</span>
-<h3 class="text-headline-md font-headline-md text-on-surface uppercase mt-2 mb-2">Entrega de la nave logística de Barcelona</h3>
-<p class="text-on-surface-variant text-sm">25.000 m² ejecutados en 7 meses, dentro del plazo previsto.</p>
+<div class="lg:col-span-6">
+<div class="aspect-[4/5] md:aspect-[4/3] overflow-hidden border border-structural-line">
+<img src="assets/img/empresa-sistema-constructivo.svg" alt="Detalle de unión atornillada en estructura de acero" class="w-full h-full object-cover">
 </div>
 </div>
 </div>
 </section>
 
-<!-- CTA FINAL -->
-<section class="py-20 md:py-24 relative overflow-hidden">
-<div class="absolute inset-0 blueprint-grid opacity-10"></div>
-<div class="relative w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
-<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface uppercase mb-6">¿Tienes un proyecto en marcha?</h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Cuéntanos los detalles de tu obra y te preparamos un presupuesto técnico sin compromiso.</p>
-<a class="btn-primary" href="contacto.html">
-Contactar con MONVAGA
-<span class="material-symbols-outlined ml-2">arrow_forward</span>
+<!-- SOSTENIBILIDAD / CALIDAD -->
+<section class="py-16 md:py-24 border-b border-structural-line">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin grid grid-cols-1 md:grid-cols-2 gap-grid-gutter">
+<div class="card-soft">
+<span class="material-symbols-outlined text-burnt-orange text-3xl mb-4">eco</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mb-3">Sostenibilidad</h3>
+<p class="font-body-md text-body-md text-steel-gray mb-6">La Sostenibilidad es un principio fundamental establecido en nuestro plan estratégico, lo entendemos así para construir un modelo de gestión que sea responsable, equitativo y ético.</p>
+<a class="btn-text" href="sostenibilidad.html">Leer manifiesto</a>
+</div>
+<div class="card-soft">
+<span class="material-symbols-outlined text-burnt-orange text-3xl mb-4">verified</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mb-3">Calidad y ejecución</h3>
+<p class="font-body-md text-body-md text-steel-gray mb-6">Disponemos de los medios, tanto materiales como humanos, para el desarrollo de las estructuras, íntegramente atornilladas, lo que nos permite obtener productos de gran calidad, con plazos ajustados de ejecución.</p>
+<a class="btn-text" href="empresa.html">Descubrir proceso</a>
+</div>
+</div>
+</section>
+
+<!-- NOTICIAS -->
+<section class="py-16 md:py-24 border-b border-structural-line bg-surface-container-low">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin">
+<div class="flex items-end justify-between mb-8">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-anthracite">Últimas noticias</h2>
+<a class="btn-text" href="noticias.html">Ver todas</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<a class="news-card" href="https://monvaga.com/durabilidad-y-resistencia/" target="_blank" rel="noopener">
+<span class="font-label-caps text-label-caps text-steel-gray uppercase">25 Nov, 24</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mt-2 mb-2">Estructuras metálicas: la solución inteligente para proyectos de construcción modernos</h3>
+<p class="font-body-md text-body-md text-steel-gray">En la actualidad, la industria de la construcción exige soluciones que combinen rapidez, resistencia, precisión y rentabilidad.</p>
 </a>
+<a class="news-card" href="https://monvaga.com/las-ventajas-de-la-construccion-en-acero-2/" target="_blank" rel="noopener">
+<span class="font-label-caps text-label-caps text-steel-gray uppercase">21 Nov, 24</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mt-2 mb-2">Estructuras metálicas para proyectos industriales: eficiencia, seguridad y crecimiento</h3>
+<p class="font-body-md text-body-md text-steel-gray">La construcción en acero ha ganado popularidad gracias a sus numerosas ventajas en durabilidad y eficiencia.</p>
+</a>
+<a class="news-card" href="https://monvaga.com/ampliacion-centro-comercial-jonquera/" target="_blank" rel="noopener">
+<span class="font-label-caps text-label-caps text-steel-gray uppercase">14 Nov, 24</span>
+<h3 class="font-headline-md text-headline-md text-anthracite mt-2 mb-2">Ampliación de un Centro Comercial en La Jonquera</h3>
+<p class="font-body-md text-body-md text-steel-gray">Parte de nuestro equipo lleva a cabo la ampliación de un Centro Comercial gracias al uso del acero.</p>
+</a>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="relative py-16 md:py-24 pattern-structural">
+<div class="absolute inset-0 bg-surface/80"></div>
+<div class="relative max-w-container mx-auto px-6 md:px-grid-margin text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-anthracite mb-6">¿Tienes un proyecto en marcha?</h2>
+<p class="font-body-lg text-body-lg text-steel-gray max-w-2xl mx-auto mb-10">Cuéntanos los detalles de tu obra y te preparamos una propuesta técnica sin compromiso.</p>
+<a class="btn-primary" href="contacto.html">Contacta con Monvaga</a>
 </div>
 </section>
 </main>
 
-<!-- FOOTER -->
-<footer class="border-t border-outline-variant bg-surface-container-lowest">
-<div class="w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-16">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-12">
-<div>
-<span class="text-headline-md font-headline-md font-bold text-on-surface uppercase">MONVAGA</span>
-<p class="text-on-surface-variant text-sm mt-4">Estructuras metálicas llave en mano para naves industriales y grandes edificios desde 1982.</p>
+<footer class="bg-surface-container-high w-full border-t border-structural-line">
+<div class="max-w-container mx-auto px-6 md:px-grid-margin py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter mb-12">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-primary lowercase mb-4">monvaga</div>
+<p class="font-caption text-caption text-steel-gray max-w-xs">Transformamos el acero en estructuras que dan forma al futuro. Diseño, fabricación y montaje de soluciones metálicas de alta precisión.</p>
 </div>
 <div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Navegación</span>
-<ul class="mt-4 space-y-2 text-sm">
-<li><a class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="empresa.html">Empresa</a></li>
-<li><a class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="servicios.html">Servicios</a></li>
-<li><a class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="proyectos.html">Proyectos</a></li>
-<li><a class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="sostenibilidad.html">Sostenibilidad</a></li>
-<li><a class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="noticias.html">Noticias</a></li>
+<span class="font-label-caps text-label-caps text-steel-gray uppercase tracking-widest">Legal</span>
+<ul class="mt-4 flex flex-col gap-2">
+<li><a class="font-body-md text-body-md text-anthracite hover:text-burnt-orange transition-colors" href="https://monvaga.com/politica-de-privacidad/" target="_blank" rel="noopener">Privacidad</a></li>
+<li><a class="font-body-md text-body-md text-anthracite hover:text-burnt-orange transition-colors" href="#">Aviso Legal</a></li>
+<li><a class="font-body-md text-body-md text-anthracite hover:text-burnt-orange transition-colors" href="#">Cookies</a></li>
 </ul>
 </div>
 <div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Contacto</span>
-<ul class="mt-4 space-y-2 text-sm text-on-surface-variant">
-<li>Polígono Industrial Les Fallulles, Nave 12<br>25230 Mollerussa, Lleida</li>
-<li>973 19 63 55</li>
-<li>info@monvaga.es</li>
+<span class="font-label-caps text-label-caps text-steel-gray uppercase tracking-widest">Contacto</span>
+<ul class="mt-4 flex flex-col gap-2 font-body-md text-body-md text-anthracite">
+<li><a class="hover:text-burnt-orange transition-colors" href="tel:+34973196355">973 19 63 55</a></li>
+<li><a class="hover:text-burnt-orange transition-colors" href="mailto:monvaga@monvaga.com">monvaga@monvaga.com</a></li>
+<li class="text-steel-gray">carretera C13 - KM 13<br>25660 Alcoletge, Lleida</li>
 </ul>
 </div>
 <div>
-<span class="text-label-mono font-label-mono text-on-surface-variant uppercase tracking-widest">Síguenos</span>
-<div class="flex space-x-4 mt-4">
-<a aria-label="LinkedIn" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="#">LinkedIn</a>
-<a aria-label="Instagram" class="text-on-surface-variant hover:text-industrial-orange transition-colors" href="#">Instagram</a>
+<span class="font-label-caps text-label-caps text-steel-gray uppercase tracking-widest">Síguenos</span>
+<ul class="mt-4 flex flex-col gap-2">
+<li><a class="font-body-md text-body-md text-anthracite hover:text-burnt-orange transition-colors" href="https://www.instagram.com/monvagaoficial/" target="_blank" rel="noopener">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-anthracite hover:text-burnt-orange transition-colors" href="https://www.linkedin.com/company/monvaga/" target="_blank" rel="noopener">Linkedin</a></li>
+</ul>
 </div>
-<a class="btn-secondary mt-6 text-sm" href="contacto.html">Solicitar presupuesto</a>
 </div>
-</div>
-<div class="section-divider mb-6"></div>
-<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-on-surface-variant">
-<span>© <span data-year>2026</span> MONVAGA Estructuras Metálicas S.L. Todos los derechos reservados.</span>
-<span class="text-label-mono font-label-mono">CIF B00000000</span>
+<div class="border-t border-structural-line pt-6 flex flex-col md:flex-row justify-between items-center gap-2 font-caption text-caption text-steel-gray">
+<span>© <span data-year>2026</span> Monvaga Structural Steel. Todos los derechos reservados.</span>
 </div>
 </div>
 </footer>
