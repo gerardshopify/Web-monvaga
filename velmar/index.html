@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELMAR — Alquiler de coches de lujo en la Costa del Sol</title>
+  <meta name="description" content="Alquiler de deportivos, descapotables y SUV premium con entrega 24/7 en el aeropuerto de Málaga, Marbella, Puerto Banús y Sotogrande. Seguro a todo riesgo incluido, sin letra pequeña." />
+  <meta property="og:title" content="VELMAR — Alquiler de coches de lujo en la Costa del Sol" />
+  <meta property="og:description" content="Doscientos kilómetros de costa. Las llaves, tuyas. Deportivos y descapotables premium con entrega donde estés." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Manrope:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+
+  <link rel="stylesheet" href="styles.css?v=20260809" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "name": "VELMAR",
+    "description": "Alquiler de coches de lujo en la Costa del Sol con entrega en aeropuerto de Málaga, Marbella y Puerto Banús.",
+    "areaServed": ["Málaga", "Marbella", "Puerto Banús", "Estepona", "Sotogrande", "Mijas", "Fuengirola"],
+    "telephone": "+34 600 000 000",
+    "email": "reservas@velmar.es",
+    "priceRange": "€€€€"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#casa">Saltar al contenido</a>
+
+  <!-- ====== Escena 3D persistente ====== -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ====== Cursor ====== -->
+  <div class="cursor" data-cursor-root aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <!-- ====== Nav ====== -->
+  <header class="nav">
+    <a class="nav-brand" href="#costa" data-cursor>VELMAR<span class="nav-brand-sub">Costa del Sol</span></a>
+    <p class="nav-chapter" aria-live="polite"><span data-chapter-label>00 · LA COSTA</span></p>
+    <a class="nav-cta btn btn-solid" href="#reserva" data-cursor>Reservar</a>
+  </header>
+
+  <main id="viaje">
+
+    <!-- ====== 00 · LA COSTA (hero) ====== -->
+    <section class="chapter hero" id="costa" data-chapter="00 · LA COSTA">
+      <div class="hero-inner halo">
+        <p class="kicker">Velmar · Alquiler de lujo · Málaga — Sotogrande</p>
+        <h1 class="hero-title" data-split>Doscientos kilómetros de costa.<br /><em>Las llaves, tuyas.</em></h1>
+        <p class="hero-sub" data-reveal>Deportivos, descapotables y SUV premium con entrega en el
+        aeropuerto de Málaga, tu hotel o tu villa. Sin colas, sin sorpresas, sin letra pequeña.</p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-solid" href="#flota" data-cursor>Ver la flota</a>
+          <a class="btn btn-ghost" href="#reserva" data-cursor>Reservar ahora</a>
+        </div>
+        <p class="hero-meta" data-reveal>Entrega 24/7 · Seguro a todo riesgo incluido · Cancelación gratuita 48 h</p>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-hint-label">arranca</span>
+        <span class="scroll-hint-line"></span>
+      </div>
+    </section>
+
+    <!-- ====== 01 · LA CASA ====== -->
+    <section class="chapter" id="casa" data-chapter="01 · LA CASA">
+      <div class="block block-right halo">
+        <p class="kicker">01 · La casa</p>
+        <h2 class="block-title" data-split>Un buen viaje empieza<br /><em>antes de arrancar.</em></h2>
+        <p class="block-text" data-reveal>Aterrizas en Málaga. Tu coche ya está en la terminal, con el
+        depósito lleno, la temperatura puesta y un contrato de una sola página. Firmas, te damos las
+        llaves y la ruta empieza donde acaba la pasarela.</p>
+        <p class="block-text" data-reveal>Somos una casa pequeña a propósito: pocos coches, impecables,
+        y una persona con nombre y apellidos al otro lado del teléfono. Del primer mensaje a la
+        devolución, hablas siempre con la misma.</p>
+        <p class="block-note" data-reveal>Flota propia · Trato directo · Málaga — Sotogrande</p>
+      </div>
+    </section>
+
+    <!-- ====== 02 · LA FLOTA ====== -->
+    <section class="chapter" id="flota" data-chapter="02 · LA FLOTA">
+      <div class="block block-center halo">
+        <p class="kicker">02 · La flota</p>
+        <h2 class="block-title" data-split>Cuatro maneras<br /><em>de bajar la capota.</em></h2>
+      </div>
+      <div class="fleet" role="list">
+
+        <article class="car" role="listitem" data-reveal data-cursor>
+          <div class="car-visual" aria-hidden="true">
+            <svg viewBox="0 0 260 110" class="car-svg">
+              <path class="car-line" d="M12,84 L26,83 C34,73 54,64 84,59 L120,54 C142,51 164,52 182,57 C202,62 226,73 244,83 L246,85" />
+              <path class="car-line" d="M98,58 C110,50 132,47 150,49 L166,53" />
+              <path class="car-line thin" d="M198,57 L220,50 L228,50 M26,83 L48,80 M120,54 L124,47" />
+              <circle class="car-wheel" cx="64" cy="85" r="14" /><circle class="car-hub" cx="64" cy="85" r="5" />
+              <circle class="car-wheel" cx="196" cy="85" r="14" /><circle class="car-hub" cx="196" cy="85" r="5" />
+              <path class="car-ground" d="M8,102 L252,102" />
+            </svg>
+          </div>
+          <div class="car-meta">
+            <p class="car-num">F/01 — Superdeportivo</p>
+            <h3 class="car-title">Lamborghini Huracán EVO Spyder</h3>
+            <p class="car-specs">V10 atmosférico · 640 CV · 0–100 en 3,1 s · 2 plazas</p>
+            <p class="car-price"><span>desde</span> 890 € <span>/ día</span></p>
+          </div>
+        </article>
+
+        <article class="car" role="listitem" data-reveal data-cursor>
+          <div class="car-visual" aria-hidden="true">
+            <svg viewBox="0 0 260 110" class="car-svg">
+              <path class="car-line" d="M16,84 L32,80 C42,68 60,60 84,58 L120,56 L138,46 C144,42 152,42 156,46 L160,56 C186,58 214,66 242,82 L246,85" />
+              <path class="car-line thin" d="M120,56 L138,46 M160,57 L156,47" />
+              <path class="car-line thin" d="M34,80 L58,78 M204,79 L232,80" />
+              <circle class="car-wheel" cx="66" cy="85" r="14" /><circle class="car-hub" cx="66" cy="85" r="5" />
+              <circle class="car-wheel" cx="198" cy="85" r="14" /><circle class="car-hub" cx="198" cy="85" r="5" />
+              <path class="car-ground" d="M8,102 L252,102" />
+            </svg>
+          </div>
+          <div class="car-meta">
+            <p class="car-num">F/02 — Descapotable</p>
+            <h3 class="car-title">Porsche 911 Carrera Cabriolet</h3>
+            <p class="car-specs">385 CV · 0–100 en 4,2 s · 2+2 plazas · capota en 12 s</p>
+            <p class="car-price"><span>desde</span> 340 € <span>/ día</span></p>
+          </div>
+        </article>
+
+        <article class="car" role="listitem" data-reveal data-cursor>
+          <div class="car-visual" aria-hidden="true">
+            <svg viewBox="0 0 260 110" class="car-svg">
+              <path class="car-line" d="M18,84 L28,82 L34,60 C36,52 44,46 56,44 L172,40 C188,40 200,46 208,56 L220,70 L240,78 L246,84" />
+              <path class="car-line" d="M60,44 L64,58 L166,55 L170,41" />
+              <path class="car-line thin" d="M100,43 L102,57 M136,42 L138,56 M30,74 L222,70" />
+              <circle class="car-wheel" cx="70" cy="85" r="15" /><circle class="car-hub" cx="70" cy="85" r="5.5" />
+              <circle class="car-wheel" cx="192" cy="85" r="15" /><circle class="car-hub" cx="192" cy="85" r="5.5" />
+              <path class="car-ground" d="M8,103 L252,103" />
+            </svg>
+          </div>
+          <div class="car-meta">
+            <p class="car-num">F/03 — SUV</p>
+            <h3 class="car-title">Range Rover Sport Dynamic</h3>
+            <p class="car-specs">530 CV · 5 plazas · maletero para cuatro maletas y dos bolsas de golf</p>
+            <p class="car-price"><span>desde</span> 275 € <span>/ día</span></p>
+          </div>
+        </article>
+
+        <article class="car" role="listitem" data-reveal data-cursor>
+          <div class="car-visual" aria-hidden="true">
+            <svg viewBox="0 0 260 110" class="car-svg">
+              <path class="car-line" d="M14,84 L30,82 C38,72 50,64 70,60 L106,56 C118,46 140,40 158,42 C172,44 182,50 188,58 C208,62 228,72 244,82 L246,85" />
+              <path class="car-line thin" d="M106,56 L112,48 M186,58 L180,50" />
+              <path class="car-line thin" d="M32,80 L56,78 M208,78 L234,80" />
+              <circle class="car-wheel" cx="66" cy="85" r="14" /><circle class="car-hub" cx="66" cy="85" r="5" />
+              <circle class="car-wheel" cx="196" cy="85" r="14" /><circle class="car-hub" cx="196" cy="85" r="5" />
+              <path class="car-ground" d="M8,102 L252,102" />
+            </svg>
+          </div>
+          <div class="car-meta">
+            <p class="car-num">F/04 — Gran turismo</p>
+            <h3 class="car-title">Mercedes-AMG SL 55</h3>
+            <p class="car-specs">476 CV · 0–100 en 3,9 s · el clásico de la Milla de Oro</p>
+            <p class="car-price"><span>desde</span> 420 € <span>/ día</span></p>
+          </div>
+        </article>
+
+      </div>
+      <p class="fleet-note halo" data-reveal>Todos los precios incluyen seguro a todo riesgo sin franquicia,
+      300 km diarios y segundo conductor. Lo que ves es lo que pagas.</p>
+    </section>
+
+    <!-- ====== 03 · EL SERVICIO (túnel) ====== -->
+    <section class="chapter chapter-tall" id="servicio" data-chapter="03 · EL SERVICIO">
+      <div class="block block-left halo">
+        <p class="kicker">03 · El servicio</p>
+        <h2 class="block-title" data-split>De la pasarela<br /><em>al paseo marítimo.</em></h2>
+      </div>
+      <ol class="steps">
+        <li class="step halo" data-reveal>
+          <p class="step-num">S/01</p>
+          <h3 class="step-title">Reserva en dos minutos</h3>
+          <p class="step-text">Un WhatsApp o una llamada. Te confirmamos coche, precio cerrado y
+          punto de entrega en el momento. Sin formularios de siete pantallas.</p>
+        </li>
+        <li class="step halo" data-reveal>
+          <p class="step-num">S/02</p>
+          <h3 class="step-title">Entrega donde digas</h3>
+          <p class="step-text">Aeropuerto de Málaga a pie de terminal, puerto, hotel o villa,
+          de Málaga a Sotogrande. De día, de noche y en agosto.</p>
+        </li>
+        <li class="step halo" data-reveal>
+          <p class="step-num">S/03</p>
+          <h3 class="step-title">Conduce sin vigilar el cuentakilómetros</h3>
+          <p class="step-text">300 km al día, ampliables. Segundo conductor incluido. Sillita
+          infantil, GPS y chófer profesional si los necesitas.</p>
+        </li>
+        <li class="step halo" data-reveal>
+          <p class="step-num">S/04</p>
+          <h3 class="step-title">Devolución flexible</h3>
+          <p class="step-text">Lo recogemos donde estés, a la hora que te venga. Vuelo con retraso:
+          te esperamos. Cambio de planes: cancelación gratuita hasta 48 h antes.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ====== 04 · LAS RUTAS ====== -->
+    <section class="chapter" id="rutas" data-chapter="04 · LAS RUTAS">
+      <div class="block block-center halo">
+        <p class="kicker">04 · Las rutas</p>
+        <h2 class="block-title" data-split>La costa que no sale<br /><em>en los folletos.</em></h2>
+        <p class="block-text" data-reveal>Llevamos años conduciendo estas carreteras. Con cada
+        entrega te dejamos nuestras rutas favoritas marcadas en el GPS.</p>
+      </div>
+      <div class="routes" role="list">
+        <article class="route halo" role="listitem" data-reveal data-cursor>
+          <p class="route-meta">R/01 · 8 KM · 15 MIN · ATARDECER</p>
+          <h3 class="route-title">La Milla de Oro</h3>
+          <p class="route-text">Marbella a Puerto Banús con el sol cayendo detrás de La Concha.
+          Reserva mesa antes de salir: se llega antes de lo que parece.</p>
+        </article>
+        <article class="route halo" role="listitem" data-reveal data-cursor>
+          <p class="route-meta">R/02 · 49 KM · 50 MIN · CURVAS</p>
+          <h3 class="route-title">La subida a Ronda</h3>
+          <p class="route-text">La A-397 desde San Pedro: la carretera por la que se alquila un
+          descapotable. Sal temprano, desayuna en el Tajo y baja sin prisa.</p>
+        </article>
+        <article class="route halo" role="listitem" data-reveal data-cursor>
+          <p class="route-meta">R/03 · 55 KM · 1 H · ACANTILADOS</p>
+          <h3 class="route-title">La vieja N-340 hasta Nerja</h3>
+          <p class="route-text">La carretera clásica de la costa: los acantilados de Maro, calas
+          sin nombre y chiringuitos donde aún se pesca el espeto.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====== 05 · SIN LETRA PEQUEÑA ====== -->
+    <section class="chapter" id="condiciones" data-chapter="05 · SIN LETRA PEQUEÑA">
+      <div class="block block-right halo">
+        <p class="kicker">05 · Sin letra pequeña</p>
+        <h2 class="block-title" data-split>Lo que otros esconden,<br /><em>nosotros lo firmamos.</em></h2>
+      </div>
+      <dl class="terms" role="list">
+        <div class="term halo" data-reveal>
+          <dt>Seguro</dt>
+          <dd>A todo riesgo sin franquicia, incluido en el precio. Asistencia en carretera 24 h
+          en toda Andalucía.</dd>
+        </div>
+        <div class="term halo" data-reveal>
+          <dt>Requisitos</dt>
+          <dd>25 años y 2 de carnet (23 con suplemento). Fianza según vehículo, retenida — no
+          cobrada — en tarjeta.</dd>
+        </div>
+        <div class="term halo" data-reveal>
+          <dt>Combustible</dt>
+          <dd>Lo entregamos lleno y lo devuelves como quieras: repostamos nosotros y pagas solo
+          el combustible, sin recargo por gestión.</dd>
+        </div>
+        <div class="term halo" data-reveal>
+          <dt>Cancelación</dt>
+          <dd>Gratuita hasta 48 h antes de la entrega. Por retraso de vuelo, sin coste: seguimos
+          tu número de vuelo y te esperamos.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ====== 06 · RESERVA ====== -->
+    <section class="chapter contact" id="reserva" data-chapter="06 · RESERVA">
+      <div class="block block-center halo">
+        <p class="kicker">06 · Reserva</p>
+        <h2 class="block-title" data-split>Mañana a las nueve,<br /><em>en tu puerta.</em></h2>
+        <p class="block-text contact-lead" data-reveal>Dinos fechas, coche y punto de entrega.
+        Respondemos en menos de una hora, de 8:00 a 23:00, en español o inglés.</p>
+        <a class="contact-phone" href="tel:+34600000000" data-reveal data-cursor>+34 600 000 000</a>
+        <div class="contact-actions" data-reveal>
+          <a class="btn btn-solid" href="https://wa.me/34600000000" data-cursor>WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:reservas@velmar.es" data-cursor>reservas@velmar.es</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 VELMAR · Alquiler de vehículos de lujo · Costa del Sol</p>
+    <p class="footer-meta">Málaga — Marbella — Puerto Banús — Estepona — Sotogrande</p>
+  </footer>
+
+  <!-- libs primero (defer conserva el orden) -->
+  <script defer src="lib/three.min.js?v=20260809"></script>
+  <script defer src="lib/gsap.min.js?v=20260809"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260809"></script>
+  <script defer src="lib/manifest.js?v=20260809"></script>
+  <script defer src="main.js?v=20260809"></script>
+</body>
+</html>
