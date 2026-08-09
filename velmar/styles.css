@@ -1,0 +1,517 @@
+/* =============================================================
+   VELMAR — Alquiler de coches de lujo · Costa del Sol
+   1. Tokens — paleta espresso / cuero / coñac / champán
+   ============================================================= */
+:root {
+  --bg:         #120b07;
+  --bg-2:       #1d130b;
+  --text:       #f1e7d6;
+  --text-muted: rgba(241, 231, 214, 0.66);
+  --text-dim:   rgba(241, 231, 214, 0.38);
+  --accent:     #c9995c;   /* coñac / champán */
+  --accent-2:   #9a6b3c;   /* cuero */
+  --spark:      #e57e50;   /* terracota del atardecer */
+  --line:       rgba(241, 231, 214, 0.13);
+  --line-gold:  rgba(201, 153, 92, 0.35);
+  --panel:      rgba(26, 17, 10, 0.68);
+
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans:  "Manrope", "Segoe UI", system-ui, sans-serif;
+  --mono:  "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+  --ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  --gutter: clamp(1.25rem, 5vw, 6.5rem);
+  --radius: 4px;
+}
+
+/* =============================================================
+   2. Reset & base
+   ============================================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--text);
+  background:
+    radial-gradient(130% 90% at 50% 0%, #221409 0%, var(--bg) 58%),
+    var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+}
+img, svg, canvas { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+a { color: inherit; text-decoration: none; }
+p { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.02; letter-spacing: 0; font-weight: 400; }
+strong { font-weight: 500; color: var(--text); }
+::selection { background: var(--accent); color: var(--bg); }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--radius);
+}
+
+.skip-link {
+  position: fixed; top: -100px; left: 1rem;
+  padding: 0.6rem 1rem; background: var(--text); color: var(--bg);
+  z-index: 9999; border-radius: var(--radius); font-weight: 500;
+}
+.skip-link:focus { top: 1rem; }
+
+/* =============================================================
+   3. Capas fijas: escena + contraste
+   ============================================================= */
+#scene {
+  position: fixed; inset: 0; z-index: 0;
+  width: 100%; height: 100%;
+}
+.scrim {
+  position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background: rgba(18, 11, 7, 0.24);
+}
+.vignette {
+  position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, transparent 34%, rgba(18, 11, 7, 0.36) 72%, rgba(18, 11, 7, 0.78) 100%),
+    linear-gradient(180deg, rgba(18, 11, 7, 0.5) 0%, transparent 26%, transparent 74%, rgba(18, 11, 7, 0.6) 100%);
+}
+.grain {
+  position: fixed; inset: 0; z-index: 2; pointer-events: none;
+  opacity: 0.06; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* =============================================================
+   4. Cursor
+   ============================================================= */
+.cursor {
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9999;
+  mix-blend-mode: difference;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.25s var(--ease-out);
+}
+.cursor.is-ready { opacity: 1; }
+@media (hover: hover) and (pointer: fine) { .cursor { display: block; } }
+.cursor-dot, .cursor-ring {
+  position: fixed; top: 0; left: 0; pointer-events: none; will-change: transform;
+}
+.cursor-dot { width: 4px; height: 4px; margin: -2px; background: #fff; border-radius: 50%; }
+.cursor-ring {
+  width: 36px; height: 36px; margin: -18px;
+  border: 1px solid #fff; border-radius: 50%;
+  transition: width 0.35s var(--ease-out), height 0.35s var(--ease-out), margin 0.35s var(--ease-out);
+}
+.cursor.is-interactive .cursor-ring { width: 58px; height: 58px; margin: -29px; }
+.has-cursor, .has-cursor a, .has-cursor button { cursor: none; }
+
+/* =============================================================
+   5. Nav
+   ============================================================= */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem var(--gutter);
+}
+.nav::before {
+  content: ""; position: absolute; inset: 0 0 -60%;
+  background: linear-gradient(180deg, rgba(18, 11, 7, 0.92) 0%, rgba(18, 11, 7, 0.5) 55%, transparent 100%);
+  pointer-events: none; z-index: -1;
+}
+.nav-brand {
+  font-family: var(--serif); font-weight: 500;
+  font-size: 1.35rem; letter-spacing: 0.34em;
+  display: flex; flex-direction: column; line-height: 1.1;
+}
+.nav-brand-sub {
+  font-family: var(--mono); font-size: 0.52rem;
+  letter-spacing: 0.42em; text-transform: uppercase;
+  color: var(--accent);
+}
+.nav-chapter {
+  font-family: var(--mono); font-size: 0.64rem;
+  letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--text-dim);
+}
+.nav-cta { display: none; }
+@media (min-width: 720px) { .nav-cta { display: inline-flex; } }
+
+/* =============================================================
+   6. Botones — sobrios, mono, esquinas vivas
+   ============================================================= */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.9rem;
+  font-family: var(--mono); font-size: 0.7rem;
+  letter-spacing: 0.24em; text-transform: uppercase;
+  border-radius: var(--radius);
+  transition: transform 0.5s var(--ease-out), background 0.35s var(--ease-out),
+              color 0.35s var(--ease-out), border-color 0.35s var(--ease-out);
+}
+.btn-solid { background: var(--accent); color: #1a1108; font-weight: 500; }
+.btn-solid:hover { background: var(--text); transform: translateY(-2px); }
+.btn-ghost {
+  border: 1px solid var(--line-gold); color: var(--text);
+  background: rgba(18, 11, 7, 0.4);
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+
+/* =============================================================
+   7. Capítulos
+   ============================================================= */
+main { position: relative; z-index: 10; }
+
+.chapter {
+  position: relative;
+  min-height: 140vh;
+  display: flex; flex-direction: column; justify-content: center;
+  gap: clamp(2.5rem, 6vh, 5rem);
+  padding: 20vh var(--gutter);
+}
+.chapter-tall { min-height: 185vh; }
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  justify-content: center;
+  padding-top: 15vh; padding-bottom: 15vh;
+}
+.contact { min-height: 118vh; }
+
+.halo { position: relative; }
+.halo::before {
+  content: ""; position: absolute; inset: -3rem -3.5rem;
+  background: radial-gradient(ellipse at center, rgba(18, 11, 7, 0.9) 0%, rgba(18, 11, 7, 0.55) 58%, transparent 100%);
+  filter: blur(10px); z-index: -1; pointer-events: none;
+}
+
+.block { max-width: 35rem; }
+.block-right  { margin-left: auto; }
+.block-left   { margin-right: auto; }
+.block-center { margin-inline: auto; text-align: center; max-width: 44rem; }
+
+.kicker {
+  font-family: var(--mono); font-size: 0.64rem; font-weight: 400;
+  letter-spacing: 0.34em; text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.7rem;
+}
+
+.hero-inner { max-width: 64rem; margin-inline: auto; text-align: center; }
+/* En el hero el halo se suaviza: el atardecer debe verse detrás del titular */
+.hero-inner.halo::before {
+  background: radial-gradient(ellipse at center, rgba(18, 11, 7, 0.55) 0%, rgba(18, 11, 7, 0.28) 55%, transparent 100%);
+}
+.hero-title {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(2.7rem, 9.2vw, 8rem);
+  line-height: 1;
+  max-width: 16ch; margin-inline: auto;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.85);
+}
+.hero-title em, .block-title em {
+  font-style: italic; font-weight: 500;
+  background: linear-gradient(100deg, var(--accent) 0%, var(--spark) 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.hero-title em .split-word, .block-title em .split-word {
+  background: linear-gradient(100deg, var(--accent) 0%, var(--spark) 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.hero-sub {
+  max-width: 36rem; margin: 2.2rem auto 0;
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  color: var(--text-muted);
+}
+.hero-actions {
+  display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center;
+  margin-top: 2.6rem;
+}
+.hero-meta {
+  margin-top: 2.4rem;
+  font-family: var(--mono); font-size: 0.62rem;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.scroll-hint {
+  position: absolute; bottom: 4vh; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 0.8rem;
+}
+.scroll-hint-label {
+  font-family: var(--mono); font-size: 0.6rem;
+  letter-spacing: 0.34em; text-transform: uppercase; color: var(--text-dim);
+}
+.scroll-hint-line {
+  width: 1px; height: 52px;
+  background: linear-gradient(180deg, var(--accent), transparent);
+  animation: hintDrop 2.4s var(--ease-soft) infinite;
+  transform-origin: top;
+}
+@keyframes hintDrop {
+  0%   { transform: scaleY(0); opacity: 0; }
+  35%  { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1) translateY(16px); opacity: 0; }
+}
+
+.block-title {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(2.3rem, 5.8vw, 5rem);
+  line-height: 1.02;
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.85);
+}
+.block-text {
+  margin-top: 1.5rem;
+  font-size: clamp(0.98rem, 1.2vw, 1.1rem);
+  color: var(--text-muted);
+}
+.block-note {
+  margin-top: 1.8rem;
+  font-family: var(--mono); font-size: 0.66rem;
+  letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* =============================================================
+   8. Flota
+   ============================================================= */
+.fleet {
+  display: grid; gap: 1.1rem;
+  max-width: 76rem; margin-inline: auto; width: 100%;
+}
+@media (min-width: 960px) { .fleet { grid-template-columns: repeat(2, 1fr); } }
+.car {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  transition: transform 0.6s var(--ease-out), border-color 0.4s var(--ease-out);
+  overflow: hidden;
+}
+@supports (backdrop-filter: blur(12px)) {
+  .car { background: rgba(26, 17, 10, 0.5); backdrop-filter: blur(12px); }
+}
+.car:hover { transform: translateY(-6px); border-color: var(--line-gold); }
+.car-visual {
+  padding: 2.2rem 2rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(201, 153, 92, 0.05) 0%, transparent 100%);
+}
+.car-svg { width: 100%; height: auto; }
+.car-line {
+  fill: none; stroke: var(--accent); stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+  transition: stroke 0.5s var(--ease-out);
+}
+.car-line.thin { stroke-width: 1; opacity: 0.45; }
+.car-wheel { fill: none; stroke: var(--accent-2); stroke-width: 1.6; transition: stroke 0.5s var(--ease-out); }
+.car-hub { fill: none; stroke: var(--accent-2); stroke-width: 1; opacity: 0.7; }
+.car-ground { fill: none; stroke: var(--text-dim); stroke-width: 1; stroke-dasharray: 2 7; opacity: 0.5; }
+.car:hover .car-line { stroke: var(--spark); }
+.car:hover .car-wheel { stroke: var(--accent); }
+.car-meta { padding: 1.6rem 2rem 2rem; }
+.car-num {
+  font-family: var(--mono); font-size: 0.62rem;
+  letter-spacing: 0.3em; text-transform: uppercase; color: var(--text-dim);
+}
+.car-title {
+  font-family: var(--serif); font-size: clamp(1.6rem, 2.2vw, 2rem);
+  margin-top: 0.8rem;
+}
+.car-specs {
+  margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-muted);
+}
+.car-price {
+  margin-top: 1.3rem;
+  font-family: var(--serif); font-size: 2rem; font-weight: 500;
+  color: var(--accent);
+  display: flex; align-items: baseline; gap: 0.5rem;
+}
+.car-price span {
+  font-family: var(--mono); font-size: 0.62rem;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-dim);
+  font-weight: 400;
+}
+.fleet-note {
+  max-width: 40rem; margin-inline: auto; text-align: center;
+  font-size: 0.92rem; color: var(--text-muted);
+}
+
+/* =============================================================
+   9. Servicio (túnel) — pasos
+   ============================================================= */
+.steps {
+  list-style: none; padding: 0;
+  display: grid; gap: clamp(3rem, 13vh, 8.5rem);
+  max-width: 30rem;
+}
+.step { max-width: 27rem; padding-left: 1.4rem; border-left: 1px solid var(--line-gold); }
+.step:nth-child(odd)  { margin-right: auto; }
+.step:nth-child(even) {
+  margin-left: auto; text-align: right;
+  padding-left: 0; padding-right: 1.4rem;
+  border-left: 0; border-right: 1px solid var(--line-gold);
+}
+@media (min-width: 960px) {
+  .steps { max-width: 58rem; margin-inline: auto; width: 100%; }
+  .step:nth-child(even) { transform: translateX(4rem); }
+  .step:nth-child(odd)  { transform: translateX(-4rem); }
+}
+.step-num {
+  font-family: var(--mono); font-size: 0.62rem;
+  letter-spacing: 0.3em; color: var(--accent);
+}
+.step-title {
+  font-family: var(--serif); font-size: clamp(1.7rem, 3vw, 2.5rem);
+  margin-top: 0.7rem;
+}
+.step-text { margin-top: 0.8rem; font-size: 0.95rem; color: var(--text-muted); }
+
+/* =============================================================
+   10. Rutas
+   ============================================================= */
+.routes {
+  display: grid; gap: 1.1rem;
+  max-width: 76rem; margin-inline: auto; width: 100%;
+}
+@media (min-width: 960px) { .routes { grid-template-columns: repeat(3, 1fr); } }
+.route {
+  padding: 2rem 1.9rem 2.1rem;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--accent-2);
+  border-radius: var(--radius);
+  background: var(--panel);
+  transition: transform 0.6s var(--ease-out), border-color 0.4s var(--ease-out);
+}
+.route:hover { transform: translateY(-6px); border-top-color: var(--spark); }
+.route-meta {
+  font-family: var(--mono); font-size: 0.6rem;
+  letter-spacing: 0.26em; color: var(--accent);
+}
+.route-title {
+  font-family: var(--serif); font-size: 1.7rem;
+  margin-top: 1rem;
+}
+.route-text { margin-top: 0.8rem; font-size: 0.93rem; color: var(--text-muted); }
+
+/* =============================================================
+   11. Condiciones
+   ============================================================= */
+.terms {
+  display: grid; gap: 1.1rem;
+  max-width: 62rem; margin-inline: auto; width: 100%;
+}
+@media (min-width: 720px) { .terms { grid-template-columns: repeat(2, 1fr); } }
+.term {
+  padding: 1.8rem 1.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.term dt {
+  font-family: var(--mono); font-size: 0.64rem;
+  letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--accent);
+}
+.term dd { margin: 0.8rem 0 0; font-size: 0.94rem; color: var(--text-muted); }
+
+/* =============================================================
+   12. Reserva + footer
+   ============================================================= */
+.contact-lead { margin-inline: auto; max-width: 31rem; }
+.contact-phone {
+  display: inline-block; margin-top: 2.4rem;
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(1.9rem, 5vw, 3.8rem);
+  color: var(--accent);
+  position: relative;
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.9);
+}
+.contact-phone::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -6px;
+  height: 1px; background: var(--accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.6s var(--ease-out);
+}
+.contact-phone:hover::after { transform: scaleX(1); }
+.contact-actions {
+  display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center;
+  margin-top: 2.4rem;
+}
+
+.footer {
+  position: relative; z-index: 10;
+  display: flex; flex-wrap: wrap; gap: 0.6rem;
+  align-items: center; justify-content: space-between;
+  padding: 1.6rem var(--gutter) 2rem;
+  border-top: 1px solid var(--line);
+  background: rgba(18, 11, 7, 0.85);
+  font-family: var(--mono); font-size: 0.62rem;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+/* =============================================================
+   13. Efectos: reveals + split
+   ============================================================= */
+[data-reveal] {
+  opacity: 0; transform: translateY(34px);
+  transition: opacity 0.9s var(--ease-soft), transform 0.9s var(--ease-soft);
+}
+[data-reveal].is-revealed { opacity: 1; transform: none; }
+
+.reveal[data-split], [data-reveal][data-split] { opacity: 1; transform: none; }
+
+[data-split] .split-word {
+  display: inline-block;
+  opacity: 0; transform: translateY(0.5em);
+  transition: opacity 0.75s var(--ease-soft), transform 0.75s var(--ease-soft);
+  transition-delay: calc(var(--wi, 0) * 65ms);
+}
+[data-split].is-visible .split-word { opacity: 1; transform: none; }
+
+/* =============================================================
+   14. Responsive fino
+   ============================================================= */
+@media (max-width: 719px) {
+  .chapter { min-height: 118vh; padding-top: 15vh; padding-bottom: 15vh; }
+  .chapter-tall { min-height: 150vh; }
+  .halo::before { inset: -1.8rem -1.4rem; }
+  .nav-chapter { display: none; }
+  .step, .step:nth-child(even) {
+    text-align: left; border-right: 0; padding-right: 0;
+    border-left: 1px solid var(--line-gold); padding-left: 1.4rem;
+    margin-left: 0; margin-right: auto;
+  }
+  .contact-actions .btn { width: 100%; }
+}
+
+/* =============================================================
+   15. Reduced motion — solo lo intrusivo
+   ============================================================= */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-hint-line { animation: none; opacity: 0.5; transform: scaleY(1); }
+  /* La escena y los micro-efectos permanecen: son la identidad.
+     El JS reduce el parallax de cámara en este modo. */
+}
