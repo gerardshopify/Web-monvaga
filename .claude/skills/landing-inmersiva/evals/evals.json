@@ -1,0 +1,24 @@
+{
+  "skill_name": "landing-inmersiva",
+  "comment": "Prompts de prueba para iterar la skill con skill-creator. Sin aserciones aún: la calidad de estas landings se evalúa mirando capturas.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Hazme una landing inmersiva para mi marca de café de especialidad 'Cumbre'. Vendemos suscripción mensual de granos. Quiero que al hacer scroll sientas que subes una montaña hasta el amanecer.",
+      "expected_output": "Carpeta estática con escena Three.js de ascenso (terreno low-poly, niebla por capas), 5-6 capítulos, paleta distinta a la azul/violeta de referencia, copy en español, checklist de robustez pasado y capturas de QA.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Quiero una web tipo awwwards para el lanzamiento de mi app de meditación. Que se sienta como sumergirse en el océano, cada vez más profundo, y al final calma total.",
+      "expected_output": "Landing scroll-driven con metáfora oceánica (planos ondulados, burbujas/partículas, azules hacia abisal, chispa cálida final), tipografías rotadas respecto a proyectos previos, sin fotos, robusta sin build step.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Necesito otra landing como la de la travesía pero para un estudio de arquitectura, que el scroll recorra como salas de un museo.",
+      "expected_output": "Reutiliza la receta (cámara por keyframes, capas de contraste) con metáfora de museo/archivo: salas encadenadas, marcos flotantes, paleta cálida editorial — sin clonar la escena cósmica ni la paleta del proyecto de referencia.",
+      "files": []
+    }
+  ]
+}
