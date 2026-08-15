@@ -1,0 +1,230 @@
+{%- comment -%}
+  Bannière anniversaire — 35e anniversaire (FR)
+  Section Shopify autonome : styles inclus, aucune dépendance externe.
+{%- endcomment -%}
+
+<div class="anniv-banner-wrapper anniv-banner-wrapper--{{ section.id }}">
+  <div class="anniv-banner" role="note">
+    <p class="anniv-banner__title">
+      {%- if section.settings.show_emoji -%}<span class="anniv-banner__emoji">🎉</span>{%- endif -%}
+      {{ section.settings.title }}
+    </p>
+    <div class="anniv-banner__text">{{ section.settings.text }}</div>
+  </div>
+</div>
+
+<style>
+  .anniv-banner-wrapper--{{ section.id }} {
+    padding: {{ section.settings.padding_top }}px {{ section.settings.padding_side }}px {{ section.settings.padding_bottom }}px;
+  }
+
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner {
+    max-width: {{ section.settings.max_width }}px;
+    margin: 0 auto;
+    background-color: {{ section.settings.bg_color }};
+    border: 1px solid {{ section.settings.border_color }};
+    border-left: {{ section.settings.accent_width }}px solid {{ section.settings.accent_color }};
+    border-radius: {{ section.settings.border_radius }}px;
+    padding: 26px 32px 28px;
+    box-sizing: border-box;
+    font-family: inherit;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__title {
+    margin: 0 0 14px;
+    color: {{ section.settings.title_color }};
+    font-size: {{ section.settings.title_size }}px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__emoji {
+    margin-right: 8px;
+    text-transform: none;
+    letter-spacing: normal;
+  }
+
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text,
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text p {
+    margin: 0;
+    color: {{ section.settings.text_color }};
+    font-size: {{ section.settings.text_size }}px;
+    font-weight: 400;
+    line-height: 1.75;
+  }
+
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text strong,
+  .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text b {
+    font-weight: 700;
+    color: {{ section.settings.text_color }};
+  }
+
+  @media screen and (max-width: 749px) {
+    .anniv-banner-wrapper--{{ section.id }} .anniv-banner {
+      padding: 20px 20px 22px;
+      border-radius: {{ section.settings.border_radius | minus: 4 }}px;
+    }
+    .anniv-banner-wrapper--{{ section.id }} .anniv-banner__title {
+      font-size: {{ section.settings.title_size | minus: 2 }}px;
+    }
+    .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text,
+    .anniv-banner-wrapper--{{ section.id }} .anniv-banner__text p {
+      font-size: {{ section.settings.text_size | minus: 2 }}px;
+      line-height: 1.7;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Bannière anniversaire",
+  "tag": "section",
+  "class": "section-anniv-banner",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_emoji",
+      "label": "Afficher l'émoji 🎉",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre",
+      "default": "FÊTONS LE 35E ANNIVERSAIRE"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Texte",
+      "default": "<p>Pour célébrer notre <strong>35e anniversaire</strong>, une sélection de pièces est disponible à un prix spécial, avec des <strong>réductions allant jusqu'à 70 %</strong>. Tant que vous pouvez cliquer sur <strong>« Ajouter au panier »</strong>, l'article est encore disponible à ce prix spécial pour l'anniversaire.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Couleurs"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Fond",
+      "default": "#FDEDEE"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Bordure",
+      "default": "#F6C9CD"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Barre latérale",
+      "default": "#C8001B"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Titre",
+      "default": "#C8001B"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Texte",
+      "default": "#1F1F1F"
+    },
+    {
+      "type": "header",
+      "content": "Mise en page"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "min": 480,
+      "max": 1400,
+      "step": 20,
+      "unit": "px",
+      "label": "Largeur maximale",
+      "default": 1180
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi des angles",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "accent_width",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "unit": "px",
+      "label": "Épaisseur de la barre latérale",
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 17
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "min": 12,
+      "max": 26,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge supérieure",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge inférieure",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_side",
+      "min": 0,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "label": "Marges latérales",
+      "default": 20
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bannière anniversaire"
+    }
+  ]
+}
+{% endschema %}
